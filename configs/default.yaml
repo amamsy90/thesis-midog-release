@@ -1,0 +1,104 @@
+# Default Hydra-style config for MIDOG++ thesis scaffold.
+# Paths are relative to the project root unless absolute.
+
+project:
+  name: midog-thesis
+  title: "Limited-Label Adaptation for Mitotic Detection Across Tissue Domains"
+  seed: 42
+  deterministic: true
+
+paths:
+  root: .
+  data_raw: data/raw
+  data_caches: data/caches
+  data_processed: data/processed
+  outputs: outputs
+  checkpoints: outputs/checkpoints
+  figures: outputs/figures
+  logs: outputs/logs
+  configs: configs
+
+# MIDOG++ (Aubreville et al., Scientific Data 2023)
+# 503 ROI cases, 7 tumor-type domains, 11,937 mitotic figures.
+# Official sources: see scripts/download_midogpp.md
+midogpp:
+  n_cases: 503
+  n_mitotic_figures: 11937
+  n_imposters: 14351
+  image_glob: "**/*.{tif,tiff,TIF,TIFF}"
+  # Filenames are defined in src/midog_thesis/paths.py (COCO_JSON_NAME, SQLITE_NAME).
+  # setup_data.py renames the upstream MIDOGpp.json / MIDOGpp.sqlite onto these.
+  annotation_coco: "MIDOG++.json"
+  annotation_sqlite: "MIDOG++.sqlite"
+  expected_size_gb_approx: 65
+
+domains:
+  # Canonical domain ids matching the MIDOG++ paper Table 1 (tumor-type domains).
+  # Breast carcinoma may be stratified by scanner (1a/1b/1c) in some splits;
+  # soft-tissue sarcoma may split 6a/6b by lab/scanner. Use `id` for LODO.
+  - id: breast_carcinoma
+    paper_id: 1
+    species: human
+    tumor_type: breast carcinoma
+    n_cases: 150
+  - id: lung_carcinoma
+    paper_id: 2
+    species: canine
+    tumor_type: lung carcinoma
+    n_cases: 44
+  - id: lymphosarcoma
+    paper_id: 3
+    species: canine
+    tumor_type: lymphosarcoma
+    n_cases: 55
+  - id: cutaneous_mast_cell_tumor
+    paper_id: 4
+    species: canine
+    tumor_type: cutaneous mast cell tumor
+    n_cases: 50
+  - id: neuroendocrine_tumor
+    paper_id: 5
+    species: human
+    tumor_type: neuroendocrine tumor
+    n_cases: 55
+  - id: soft_tissue_sarcoma
+    paper_id: 6
+    species: canine
+    tumor_type: "(sub)cutaneous soft tissue sarcoma"
+    n_cases: 100
+  - id: melanoma
+    paper_id: 7
+    species: human
+    tumor_type: cutaneous melanoma
+    n_cases: 49
+
+experiment:
+  # Limited-label adaptation settings (placeholders — tune after baseline)
+  labeled_fractions: [0.01, 0.05, 0.1, 0.2, 1.0]
+  leave_one_domain_out: true
+  source_domains: null   # null = all except target
+  target_domain: null    # set at runtime
+
+model:
+  backbone: uni          # uni | uni2-h | other (weights gated on HF)
+  # Do not claim GPU capability here; resolved at runtime by get_device_capability()
+  device: auto
+  batch_size: 8
+  num_workers: 4
+
+train:
+  max_epochs: 50
+  lr: 1.0e-4
+  weight_decay: 1.0e-4
+  amp: true              # only used when CUDA is available
+
+eval:
+  # Metrics to implement later on GPU path — names only, no invented numbers
+  detection_metrics: [F1, precision, recall]
+  # The detector evaluator uses pixels, not this micrometre note.
+  # Default in src/midog_thesis/det_eval.py is RADIUS = 25 px.
+  # The MIDOG++ reference matching distance is 30 px (OFFICIAL_MIDOGPP_RADIUS).
+  # Published Week 3 numbers used 25 px and were not recomputed.
+  match_radius_px: 25
+  official_match_radius_px: 30
+  match_radius_um: 7.5   # unused placeholder from the scaffold; the evaluator does not read it

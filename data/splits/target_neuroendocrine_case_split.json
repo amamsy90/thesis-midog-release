@@ -1,0 +1,791 @@
+{
+ "target_domain": "neuroendocrine_tumor",
+ "unit": "case",
+ "seed": 42,
+ "n_cases": 55,
+ "n_test": 30,
+ "n_pool": 25,
+ "ks": [
+  1,
+  2,
+  5,
+  10
+ ],
+ "draws": 5,
+ "bin_edges": [
+  0,
+  1,
+  4,
+  8,
+  16
+ ],
+ "bins": {
+  "0": 7,
+  "1-3": 13,
+  "4-7": 20,
+  "8-15": 7,
+  "16+": 8
+ },
+ "test_per_bin": {
+  "0": 4,
+  "1-3": 7,
+  "4-7": 11,
+  "8-15": 4,
+  "16+": 4
+ },
+ "min_mitoses_first": 0,
+ "rules": "* Unit = case (whole-slide ROI, manifest file_name). Every patch/annotation of a case stays\n    with that case. The manifest has no patient ID, so patient-level grouping is not possible;\n    each case is treated as one patient (assumption, see \"assumptions\").\n  * Cases are stratified by per-case mitosis count into bins (default 0 | 1-3 | 4-7 | 8-15 | 16+).\n    The number of test cases per bin is allocated proportionally (largest remainder) so that\n    the test set has n_test cases in total.\n  * Within a bin, cases are ordered by (mitosis count, seeded random tie-break) and test cases\n    are taken by systematic sampling with a seeded random offset, so test and pool both get\n    cases from the low and high end of every bin (protects against the heavy tail landing\n    on one side).\n  * Pool = remaining cases. For each draw r, the pool is shuffled once with a seeded RNG and\n    the budget-K subset is the first K cases of that ordering, so subsets are nested\n    (K=1 in K=2 in K=5 in K=10) within a draw.\n  * Every label used for adaptation, threshold selection or validation must come from the\n    K budget cases of that draw. Test cases are never used for any choice.\n  * --min-mitoses-first N (default 0 = off) optionally rejects orderings whose first case has\n    fewer than N mitoses. Off by default: pure random draws are the unbiased protocol.",
+ "assumptions": [
+  "manifest has no patient ID; each case treated as a separate patient",
+  "budget counts labelled cases; all mitosis and imposter labels inside a budget case are available"
+ ],
+ "test": [
+  "350.tiff",
+  "352.tiff",
+  "354.tiff",
+  "355.tiff",
+  "356.tiff",
+  "357.tiff",
+  "358.tiff",
+  "359.tiff",
+  "360.tiff",
+  "361.tiff",
+  "362.tiff",
+  "363.tiff",
+  "364.tiff",
+  "371.tiff",
+  "372.tiff",
+  "375.tiff",
+  "376.tiff",
+  "378.tiff",
+  "383.tiff",
+  "384.tiff",
+  "386.tiff",
+  "388.tiff",
+  "390.tiff",
+  "394.tiff",
+  "395.tiff",
+  "396.tiff",
+  "398.tiff",
+  "399.tiff",
+  "400.tiff",
+  "404.tiff"
+ ],
+ "pool": [
+  "351.tiff",
+  "353.tiff",
+  "365.tiff",
+  "366.tiff",
+  "367.tiff",
+  "368.tiff",
+  "369.tiff",
+  "370.tiff",
+  "373.tiff",
+  "374.tiff",
+  "377.tiff",
+  "379.tiff",
+  "380.tiff",
+  "381.tiff",
+  "382.tiff",
+  "385.tiff",
+  "387.tiff",
+  "389.tiff",
+  "391.tiff",
+  "392.tiff",
+  "393.tiff",
+  "397.tiff",
+  "401.tiff",
+  "402.tiff",
+  "403.tiff"
+ ],
+ "totals": {
+  "test_mitoses": 308,
+  "pool_mitoses": 331,
+  "test_imposters": 1025,
+  "pool_imposters": 736
+ },
+ "cases": {
+  "350.tiff": {
+   "split": "test",
+   "n_mitotic": 4,
+   "n_imposter": 16,
+   "bin": "4-7"
+  },
+  "351.tiff": {
+   "split": "pool",
+   "n_mitotic": 4,
+   "n_imposter": 57,
+   "bin": "4-7"
+  },
+  "352.tiff": {
+   "split": "test",
+   "n_mitotic": 7,
+   "n_imposter": 27,
+   "bin": "4-7"
+  },
+  "353.tiff": {
+   "split": "pool",
+   "n_mitotic": 63,
+   "n_imposter": 40,
+   "bin": "16+"
+  },
+  "354.tiff": {
+   "split": "test",
+   "n_mitotic": 1,
+   "n_imposter": 14,
+   "bin": "1-3"
+  },
+  "355.tiff": {
+   "split": "test",
+   "n_mitotic": 4,
+   "n_imposter": 36,
+   "bin": "4-7"
+  },
+  "356.tiff": {
+   "split": "test",
+   "n_mitotic": 18,
+   "n_imposter": 68,
+   "bin": "16+"
+  },
+  "357.tiff": {
+   "split": "test",
+   "n_mitotic": 1,
+   "n_imposter": 22,
+   "bin": "1-3"
+  },
+  "358.tiff": {
+   "split": "test",
+   "n_mitotic": 0,
+   "n_imposter": 28,
+   "bin": "0"
+  },
+  "359.tiff": {
+   "split": "test",
+   "n_mitotic": 1,
+   "n_imposter": 11,
+   "bin": "1-3"
+  },
+  "360.tiff": {
+   "split": "test",
+   "n_mitotic": 2,
+   "n_imposter": 4,
+   "bin": "1-3"
+  },
+  "361.tiff": {
+   "split": "test",
+   "n_mitotic": 4,
+   "n_imposter": 122,
+   "bin": "4-7"
+  },
+  "362.tiff": {
+   "split": "test",
+   "n_mitotic": 4,
+   "n_imposter": 5,
+   "bin": "4-7"
+  },
+  "363.tiff": {
+   "split": "test",
+   "n_mitotic": 11,
+   "n_imposter": 21,
+   "bin": "8-15"
+  },
+  "364.tiff": {
+   "split": "test",
+   "n_mitotic": 23,
+   "n_imposter": 20,
+   "bin": "16+"
+  },
+  "365.tiff": {
+   "split": "pool",
+   "n_mitotic": 8,
+   "n_imposter": 14,
+   "bin": "8-15"
+  },
+  "366.tiff": {
+   "split": "pool",
+   "n_mitotic": 4,
+   "n_imposter": 10,
+   "bin": "4-7"
+  },
+  "367.tiff": {
+   "split": "pool",
+   "n_mitotic": 3,
+   "n_imposter": 37,
+   "bin": "1-3"
+  },
+  "368.tiff": {
+   "split": "pool",
+   "n_mitotic": 0,
+   "n_imposter": 5,
+   "bin": "0"
+  },
+  "369.tiff": {
+   "split": "pool",
+   "n_mitotic": 2,
+   "n_imposter": 65,
+   "bin": "1-3"
+  },
+  "370.tiff": {
+   "split": "pool",
+   "n_mitotic": 1,
+   "n_imposter": 6,
+   "bin": "1-3"
+  },
+  "371.tiff": {
+   "split": "test",
+   "n_mitotic": 3,
+   "n_imposter": 20,
+   "bin": "1-3"
+  },
+  "372.tiff": {
+   "split": "test",
+   "n_mitotic": 1,
+   "n_imposter": 8,
+   "bin": "1-3"
+  },
+  "373.tiff": {
+   "split": "pool",
+   "n_mitotic": 3,
+   "n_imposter": 16,
+   "bin": "1-3"
+  },
+  "374.tiff": {
+   "split": "pool",
+   "n_mitotic": 10,
+   "n_imposter": 19,
+   "bin": "8-15"
+  },
+  "375.tiff": {
+   "split": "test",
+   "n_mitotic": 7,
+   "n_imposter": 34,
+   "bin": "4-7"
+  },
+  "376.tiff": {
+   "split": "test",
+   "n_mitotic": 6,
+   "n_imposter": 20,
+   "bin": "4-7"
+  },
+  "377.tiff": {
+   "split": "pool",
+   "n_mitotic": 5,
+   "n_imposter": 39,
+   "bin": "4-7"
+  },
+  "378.tiff": {
+   "split": "test",
+   "n_mitotic": 4,
+   "n_imposter": 1,
+   "bin": "4-7"
+  },
+  "379.tiff": {
+   "split": "pool",
+   "n_mitotic": 4,
+   "n_imposter": 49,
+   "bin": "4-7"
+  },
+  "380.tiff": {
+   "split": "pool",
+   "n_mitotic": 5,
+   "n_imposter": 28,
+   "bin": "4-7"
+  },
+  "381.tiff": {
+   "split": "pool",
+   "n_mitotic": 7,
+   "n_imposter": 9,
+   "bin": "4-7"
+  },
+  "382.tiff": {
+   "split": "pool",
+   "n_mitotic": 2,
+   "n_imposter": 16,
+   "bin": "1-3"
+  },
+  "383.tiff": {
+   "split": "test",
+   "n_mitotic": 4,
+   "n_imposter": 39,
+   "bin": "4-7"
+  },
+  "384.tiff": {
+   "split": "test",
+   "n_mitotic": 0,
+   "n_imposter": 71,
+   "bin": "0"
+  },
+  "385.tiff": {
+   "split": "pool",
+   "n_mitotic": 4,
+   "n_imposter": 64,
+   "bin": "4-7"
+  },
+  "386.tiff": {
+   "split": "test",
+   "n_mitotic": 2,
+   "n_imposter": 8,
+   "bin": "1-3"
+  },
+  "387.tiff": {
+   "split": "pool",
+   "n_mitotic": 1,
+   "n_imposter": 17,
+   "bin": "1-3"
+  },
+  "388.tiff": {
+   "split": "test",
+   "n_mitotic": 0,
+   "n_imposter": 15,
+   "bin": "0"
+  },
+  "389.tiff": {
+   "split": "pool",
+   "n_mitotic": 15,
+   "n_imposter": 18,
+   "bin": "8-15"
+  },
+  "390.tiff": {
+   "split": "test",
+   "n_mitotic": 6,
+   "n_imposter": 21,
+   "bin": "4-7"
+  },
+  "391.tiff": {
+   "split": "pool",
+   "n_mitotic": 7,
+   "n_imposter": 20,
+   "bin": "4-7"
+  },
+  "392.tiff": {
+   "split": "pool",
+   "n_mitotic": 6,
+   "n_imposter": 23,
+   "bin": "4-7"
+  },
+  "393.tiff": {
+   "split": "pool",
+   "n_mitotic": 0,
+   "n_imposter": 12,
+   "bin": "0"
+  },
+  "394.tiff": {
+   "split": "test",
+   "n_mitotic": 5,
+   "n_imposter": 31,
+   "bin": "4-7"
+  },
+  "395.tiff": {
+   "split": "test",
+   "n_mitotic": 8,
+   "n_imposter": 153,
+   "bin": "8-15"
+  },
+  "396.tiff": {
+   "split": "test",
+   "n_mitotic": 0,
+   "n_imposter": 22,
+   "bin": "0"
+  },
+  "397.tiff": {
+   "split": "pool",
+   "n_mitotic": 0,
+   "n_imposter": 18,
+   "bin": "0"
+  },
+  "398.tiff": {
+   "split": "test",
+   "n_mitotic": 9,
+   "n_imposter": 28,
+   "bin": "8-15"
+  },
+  "399.tiff": {
+   "split": "test",
+   "n_mitotic": 8,
+   "n_imposter": 31,
+   "bin": "8-15"
+  },
+  "400.tiff": {
+   "split": "test",
+   "n_mitotic": 104,
+   "n_imposter": 70,
+   "bin": "16+"
+  },
+  "401.tiff": {
+   "split": "pool",
+   "n_mitotic": 19,
+   "n_imposter": 28,
+   "bin": "16+"
+  },
+  "402.tiff": {
+   "split": "pool",
+   "n_mitotic": 105,
+   "n_imposter": 79,
+   "bin": "16+"
+  },
+  "403.tiff": {
+   "split": "pool",
+   "n_mitotic": 53,
+   "n_imposter": 47,
+   "bin": "16+"
+  },
+  "404.tiff": {
+   "split": "test",
+   "n_mitotic": 61,
+   "n_imposter": 59,
+   "bin": "16+"
+  }
+ },
+ "draw_subsets": [
+  {
+   "draw": 0,
+   "ordering": [
+    "351.tiff",
+    "379.tiff",
+    "377.tiff",
+    "387.tiff",
+    "385.tiff",
+    "374.tiff",
+    "380.tiff",
+    "401.tiff",
+    "389.tiff",
+    "382.tiff",
+    "393.tiff",
+    "373.tiff",
+    "366.tiff",
+    "381.tiff",
+    "370.tiff",
+    "403.tiff",
+    "402.tiff",
+    "369.tiff",
+    "367.tiff",
+    "368.tiff",
+    "397.tiff",
+    "392.tiff",
+    "391.tiff",
+    "353.tiff",
+    "365.tiff"
+   ],
+   "budgets": {
+    "1": [
+     "351.tiff"
+    ],
+    "2": [
+     "351.tiff",
+     "379.tiff"
+    ],
+    "5": [
+     "351.tiff",
+     "377.tiff",
+     "379.tiff",
+     "385.tiff",
+     "387.tiff"
+    ],
+    "10": [
+     "351.tiff",
+     "374.tiff",
+     "377.tiff",
+     "379.tiff",
+     "380.tiff",
+     "382.tiff",
+     "385.tiff",
+     "387.tiff",
+     "389.tiff",
+     "401.tiff"
+    ]
+   },
+   "mitoses": {
+    "1": 4,
+    "2": 8,
+    "5": 18,
+    "10": 69
+   },
+   "imposters": {
+    "1": 57,
+    "2": 106,
+    "5": 226,
+    "10": 335
+   }
+  },
+  {
+   "draw": 1,
+   "ordering": [
+    "377.tiff",
+    "397.tiff",
+    "367.tiff",
+    "368.tiff",
+    "401.tiff",
+    "373.tiff",
+    "380.tiff",
+    "381.tiff",
+    "402.tiff",
+    "385.tiff",
+    "382.tiff",
+    "391.tiff",
+    "379.tiff",
+    "387.tiff",
+    "370.tiff",
+    "351.tiff",
+    "366.tiff",
+    "392.tiff",
+    "374.tiff",
+    "365.tiff",
+    "389.tiff",
+    "393.tiff",
+    "353.tiff",
+    "369.tiff",
+    "403.tiff"
+   ],
+   "budgets": {
+    "1": [
+     "377.tiff"
+    ],
+    "2": [
+     "377.tiff",
+     "397.tiff"
+    ],
+    "5": [
+     "367.tiff",
+     "368.tiff",
+     "377.tiff",
+     "397.tiff",
+     "401.tiff"
+    ],
+    "10": [
+     "367.tiff",
+     "368.tiff",
+     "373.tiff",
+     "377.tiff",
+     "380.tiff",
+     "381.tiff",
+     "385.tiff",
+     "397.tiff",
+     "401.tiff",
+     "402.tiff"
+    ]
+   },
+   "mitoses": {
+    "1": 5,
+    "2": 5,
+    "5": 27,
+    "10": 151
+   },
+   "imposters": {
+    "1": 39,
+    "2": 57,
+    "5": 127,
+    "10": 323
+   }
+  },
+  {
+   "draw": 2,
+   "ordering": [
+    "370.tiff",
+    "351.tiff",
+    "391.tiff",
+    "365.tiff",
+    "382.tiff",
+    "367.tiff",
+    "401.tiff",
+    "379.tiff",
+    "368.tiff",
+    "392.tiff",
+    "380.tiff",
+    "393.tiff",
+    "381.tiff",
+    "353.tiff",
+    "374.tiff",
+    "385.tiff",
+    "389.tiff",
+    "366.tiff",
+    "377.tiff",
+    "402.tiff",
+    "387.tiff",
+    "369.tiff",
+    "403.tiff",
+    "373.tiff",
+    "397.tiff"
+   ],
+   "budgets": {
+    "1": [
+     "370.tiff"
+    ],
+    "2": [
+     "351.tiff",
+     "370.tiff"
+    ],
+    "5": [
+     "351.tiff",
+     "365.tiff",
+     "370.tiff",
+     "382.tiff",
+     "391.tiff"
+    ],
+    "10": [
+     "351.tiff",
+     "365.tiff",
+     "367.tiff",
+     "368.tiff",
+     "370.tiff",
+     "379.tiff",
+     "382.tiff",
+     "391.tiff",
+     "392.tiff",
+     "401.tiff"
+    ]
+   },
+   "mitoses": {
+    "1": 1,
+    "2": 5,
+    "5": 22,
+    "10": 54
+   },
+   "imposters": {
+    "1": 6,
+    "2": 63,
+    "5": 113,
+    "10": 255
+   }
+  },
+  {
+   "draw": 3,
+   "ordering": [
+    "397.tiff",
+    "393.tiff",
+    "366.tiff",
+    "401.tiff",
+    "392.tiff",
+    "353.tiff",
+    "377.tiff",
+    "368.tiff",
+    "380.tiff",
+    "402.tiff",
+    "351.tiff",
+    "379.tiff",
+    "391.tiff",
+    "382.tiff",
+    "389.tiff",
+    "403.tiff",
+    "367.tiff",
+    "370.tiff",
+    "387.tiff",
+    "381.tiff",
+    "385.tiff",
+    "365.tiff",
+    "374.tiff",
+    "373.tiff",
+    "369.tiff"
+   ],
+   "budgets": {
+    "1": [
+     "397.tiff"
+    ],
+    "2": [
+     "393.tiff",
+     "397.tiff"
+    ],
+    "5": [
+     "366.tiff",
+     "392.tiff",
+     "393.tiff",
+     "397.tiff",
+     "401.tiff"
+    ],
+    "10": [
+     "353.tiff",
+     "366.tiff",
+     "368.tiff",
+     "377.tiff",
+     "380.tiff",
+     "392.tiff",
+     "393.tiff",
+     "397.tiff",
+     "401.tiff",
+     "402.tiff"
+    ]
+   },
+   "mitoses": {
+    "1": 0,
+    "2": 0,
+    "5": 29,
+    "10": 207
+   },
+   "imposters": {
+    "1": 18,
+    "2": 30,
+    "5": 91,
+    "10": 282
+   }
+  },
+  {
+   "draw": 4,
+   "ordering": [
+    "385.tiff",
+    "389.tiff",
+    "353.tiff",
+    "393.tiff",
+    "380.tiff",
+    "391.tiff",
+    "392.tiff",
+    "368.tiff",
+    "402.tiff",
+    "367.tiff",
+    "373.tiff",
+    "397.tiff",
+    "369.tiff",
+    "382.tiff",
+    "381.tiff",
+    "370.tiff",
+    "366.tiff",
+    "401.tiff",
+    "351.tiff",
+    "387.tiff",
+    "403.tiff",
+    "377.tiff",
+    "379.tiff",
+    "374.tiff",
+    "365.tiff"
+   ],
+   "budgets": {
+    "1": [
+     "385.tiff"
+    ],
+    "2": [
+     "385.tiff",
+     "389.tiff"
+    ],
+    "5": [
+     "353.tiff",
+     "380.tiff",
+     "385.tiff",
+     "389.tiff",
+     "393.tiff"
+    ],
+    "10": [
+     "353.tiff",
+     "367.tiff",
+     "368.tiff",
+     "380.tiff",
+     "385.tiff",
+     "389.tiff",
+     "391.tiff",
+     "392.tiff",
+     "393.tiff",
+     "402.tiff"
+    ]
+   },
+   "mitoses": {
+    "1": 4,
+    "2": 19,
+    "5": 87,
+    "10": 208
+   },
+   "imposters": {
+    "1": 64,
+    "2": 82,
+    "5": 162,
+    "10": 326
+   }
+  }
+ ]
+}

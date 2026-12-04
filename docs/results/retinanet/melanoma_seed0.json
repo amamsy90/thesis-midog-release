@@ -1,0 +1,204 @@
+{
+ "domain": "melanoma",
+ "detector": "torchvision retinanet_resnet50_fpn_v2 (own training, not the official MIDOG++ model)",
+ "DEBUG_RUN": false,
+ "config": {
+  "domain": "melanoma",
+  "iters": 8000,
+  "bs": 8,
+  "lr": 0.01,
+  "seed": 0,
+  "classes": 2,
+  "config_name": "retinanet",
+  "max_val_cases": 0,
+  "max_test_cases": 0,
+  "tag": "",
+  "debug": false,
+  "anchor_sizes": [
+   [
+    16,
+    20,
+    25
+   ],
+   [
+    32,
+    40,
+    50
+   ],
+   [
+    64,
+    80,
+    101
+   ],
+   [
+    128,
+    161,
+    203
+   ],
+   [
+    256,
+    322,
+    406
+   ]
+  ],
+  "aspect_ratios": [
+   0.5,
+   1.0,
+   2.0
+  ],
+  "detector_nms": 0.4,
+  "score_thresh": 0.05,
+  "dets_per_img": 100,
+  "tile": 512,
+  "tile_stride": 448,
+  "cross_tile_nms": 0.3,
+  "warmup": 300,
+  "wd": 0.0001,
+  "momentum": 0.9,
+  "clip": 10.0,
+  "amp": "bfloat16",
+  "radii_px": [
+   25.0,
+   30.0
+  ],
+  "weights": "retinanet_resnet50_fpn_v2_coco-5905b1c5.pth",
+  "weights_sha256": "5905b1c544219215e544dbe319720397bc4e68de61a733a59350d7976645b769",
+  "split_file": "data/splits/lodo_melanoma.json",
+  "split_sha256": "b7f1308464a80840f9d577aad0cf826a61d0f8f4d72d3231dab302e79121cc50",
+  "manifest_sha256": "cce649749018c9c4aa72887411191573db26b1edefbfefc1e9bd4e5c6421eeaf",
+  "code_sha256": {
+   "scripts/run_retinanet_fold.py": "1180ffe471378c522e54bea3232fe1ebdbd131f95e8e92a84d1d62ab70c320ef",
+   "src/midog_thesis/detection.py": "8cdc20e372a8668cdfdd48fd63c9a3b0995df00c6292ddb9b11096ff866801f5",
+   "src/midog_thesis/det_eval.py": "30b3759e25fc7781a3a86336f6077857300cceb0a4309774972891064f86dacd"
+  },
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130"
+ },
+ "fingerprint": "b6da44767972b1802c383bf4524341054e27e1e7a760f3be9fab5e7742bd08cc",
+ "git": {
+  "commit": "83f35c447f46fe474fc56f3150b4a08b6599ced6",
+  "dirty_tracked_files": []
+ },
+ "val_source": {
+  "threshold": 0.46875,
+  "tp": 1245,
+  "fp": 210,
+  "fn": 321,
+  "precision": 0.8556701030927835,
+  "recall": 0.7950191570881227,
+  "f1": 0.8242303872889772,
+  "ap": 0.8988457003682617,
+  "n_gt": 1566,
+  "n_cases": 46
+ },
+ "test": {
+  "threshold": 0.46875,
+  "tp": 901,
+  "fp": 139,
+  "fn": 249,
+  "precision": 0.8663461538461539,
+  "recall": 0.7834782608695652,
+  "f1": 0.8228310502283105,
+  "ap": 0.891919817016072,
+  "n_gt": 1150,
+  "n_pred_total": 11341,
+  "n_cases": 49,
+  "oracle_f1_on_test": {
+   "threshold": 0.4453125,
+   "tp": 917,
+   "fp": 159,
+   "fn": 233,
+   "precision": 0.8522304832713755,
+   "recall": 0.7973913043478261,
+   "f1": 0.8238993710691824,
+   "DIAGNOSTIC_ONLY_tuned_on_test": true
+  }
+ },
+ "by_radius": {
+  "radius_25": {
+   "radius_px": 25.0,
+   "val_source": {
+    "threshold": 0.46875,
+    "tp": 1245,
+    "fp": 210,
+    "fn": 321,
+    "precision": 0.8556701030927835,
+    "recall": 0.7950191570881227,
+    "f1": 0.8242303872889772,
+    "ap": 0.8988457003682617,
+    "n_gt": 1566,
+    "n_cases": 46
+   },
+   "test": {
+    "threshold": 0.46875,
+    "tp": 901,
+    "fp": 139,
+    "fn": 249,
+    "precision": 0.8663461538461539,
+    "recall": 0.7834782608695652,
+    "f1": 0.8228310502283105,
+    "ap": 0.891919817016072,
+    "n_gt": 1150,
+    "n_pred_total": 11341,
+    "n_cases": 49,
+    "oracle_f1_on_test": {
+     "threshold": 0.4453125,
+     "tp": 917,
+     "fp": 159,
+     "fn": 233,
+     "precision": 0.8522304832713755,
+     "recall": 0.7973913043478261,
+     "f1": 0.8238993710691824,
+     "DIAGNOSTIC_ONLY_tuned_on_test": true
+    }
+   }
+  },
+  "radius_30": {
+   "radius_px": 30.0,
+   "val_source": {
+    "threshold": 0.46875,
+    "tp": 1248,
+    "fp": 207,
+    "fn": 318,
+    "precision": 0.8577319587628865,
+    "recall": 0.7969348659003831,
+    "f1": 0.8262164846077458,
+    "ap": 0.9006246807951795,
+    "n_gt": 1566,
+    "n_cases": 46
+   },
+   "test": {
+    "threshold": 0.46875,
+    "tp": 906,
+    "fp": 134,
+    "fn": 244,
+    "precision": 0.8711538461538462,
+    "recall": 0.7878260869565218,
+    "f1": 0.8273972602739725,
+    "ap": 0.8975741927564114,
+    "n_gt": 1150,
+    "n_pred_total": 11341,
+    "n_cases": 49,
+    "oracle_f1_on_test": {
+     "threshold": 0.4453125,
+     "tp": 922,
+     "fp": 154,
+     "fn": 228,
+     "precision": 0.8568773234200744,
+     "recall": 0.8017391304347826,
+     "f1": 0.8283917340521114,
+     "DIAGNOSTIC_ONLY_tuned_on_test": true
+    }
+   }
+  }
+ },
+ "timing_s": {
+  "train_s": 939.1336395740509,
+  "val_infer_s": 58.12364745140076,
+  "test_infer_s": 56.03742718696594,
+  "total_s": 1053.5065002441406
+ },
+ "seed": 0,
+ "mean_dets_per_test_roi": 231.44897959183675,
+ "peak_gpu_mem_gib": 3.1698713302612305
+}

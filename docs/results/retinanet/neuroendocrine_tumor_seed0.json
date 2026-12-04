@@ -1,0 +1,204 @@
+{
+ "domain": "neuroendocrine_tumor",
+ "detector": "torchvision retinanet_resnet50_fpn_v2 (own training, not the official MIDOG++ model)",
+ "DEBUG_RUN": false,
+ "config": {
+  "domain": "neuroendocrine_tumor",
+  "iters": 8000,
+  "bs": 8,
+  "lr": 0.01,
+  "seed": 0,
+  "classes": 2,
+  "config_name": "retinanet",
+  "max_val_cases": 0,
+  "max_test_cases": 0,
+  "tag": "",
+  "debug": false,
+  "anchor_sizes": [
+   [
+    16,
+    20,
+    25
+   ],
+   [
+    32,
+    40,
+    50
+   ],
+   [
+    64,
+    80,
+    101
+   ],
+   [
+    128,
+    161,
+    203
+   ],
+   [
+    256,
+    322,
+    406
+   ]
+  ],
+  "aspect_ratios": [
+   0.5,
+   1.0,
+   2.0
+  ],
+  "detector_nms": 0.4,
+  "score_thresh": 0.05,
+  "dets_per_img": 100,
+  "tile": 512,
+  "tile_stride": 448,
+  "cross_tile_nms": 0.3,
+  "warmup": 300,
+  "wd": 0.0001,
+  "momentum": 0.9,
+  "clip": 10.0,
+  "amp": "bfloat16",
+  "radii_px": [
+   25.0,
+   30.0
+  ],
+  "weights": "retinanet_resnet50_fpn_v2_coco-5905b1c5.pth",
+  "weights_sha256": "5905b1c544219215e544dbe319720397bc4e68de61a733a59350d7976645b769",
+  "split_file": "data/splits/lodo_neuroendocrine_tumor.json",
+  "split_sha256": "d698fcbc368d1fdc7d1f633b29a56acbf8d8b071ebc98dbffeaf0f85bc23b684",
+  "manifest_sha256": "cce649749018c9c4aa72887411191573db26b1edefbfefc1e9bd4e5c6421eeaf",
+  "code_sha256": {
+   "scripts/run_retinanet_fold.py": "1180ffe471378c522e54bea3232fe1ebdbd131f95e8e92a84d1d62ab70c320ef",
+   "src/midog_thesis/detection.py": "8cdc20e372a8668cdfdd48fd63c9a3b0995df00c6292ddb9b11096ff866801f5",
+   "src/midog_thesis/det_eval.py": "30b3759e25fc7781a3a86336f6077857300cceb0a4309774972891064f86dacd"
+  },
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130"
+ },
+ "fingerprint": "dfd542c8fbb937f60bae71007125cb4c4c8ef2d11d720e35ebecf11702bf192f",
+ "git": {
+  "commit": "83f35c447f46fe474fc56f3150b4a08b6599ced6",
+  "dirty_tracked_files": []
+ },
+ "val_source": {
+  "threshold": 0.453125,
+  "tp": 786,
+  "fp": 226,
+  "fn": 275,
+  "precision": 0.7766798418972332,
+  "recall": 0.7408105560791706,
+  "f1": 0.7583212735166425,
+  "ap": 0.8309774590534743,
+  "n_gt": 1061,
+  "n_cases": 45
+ },
+ "test": {
+  "threshold": 0.453125,
+  "tp": 424,
+  "fp": 153,
+  "fn": 215,
+  "precision": 0.7348353552859619,
+  "recall": 0.6635367762128326,
+  "f1": 0.6973684210526316,
+  "ap": 0.7491659712429067,
+  "n_gt": 639,
+  "n_pred_total": 17441,
+  "n_cases": 55,
+  "oracle_f1_on_test": {
+   "threshold": 0.4921875,
+   "tp": 410,
+   "fp": 98,
+   "fn": 229,
+   "precision": 0.8070866141732284,
+   "recall": 0.6416275430359938,
+   "f1": 0.7149084568439408,
+   "DIAGNOSTIC_ONLY_tuned_on_test": true
+  }
+ },
+ "by_radius": {
+  "radius_25": {
+   "radius_px": 25.0,
+   "val_source": {
+    "threshold": 0.453125,
+    "tp": 786,
+    "fp": 226,
+    "fn": 275,
+    "precision": 0.7766798418972332,
+    "recall": 0.7408105560791706,
+    "f1": 0.7583212735166425,
+    "ap": 0.8309774590534743,
+    "n_gt": 1061,
+    "n_cases": 45
+   },
+   "test": {
+    "threshold": 0.453125,
+    "tp": 424,
+    "fp": 153,
+    "fn": 215,
+    "precision": 0.7348353552859619,
+    "recall": 0.6635367762128326,
+    "f1": 0.6973684210526316,
+    "ap": 0.7491659712429067,
+    "n_gt": 639,
+    "n_pred_total": 17441,
+    "n_cases": 55,
+    "oracle_f1_on_test": {
+     "threshold": 0.4921875,
+     "tp": 410,
+     "fp": 98,
+     "fn": 229,
+     "precision": 0.8070866141732284,
+     "recall": 0.6416275430359938,
+     "f1": 0.7149084568439408,
+     "DIAGNOSTIC_ONLY_tuned_on_test": true
+    }
+   }
+  },
+  "radius_30": {
+   "radius_px": 30.0,
+   "val_source": {
+    "threshold": 0.453125,
+    "tp": 787,
+    "fp": 225,
+    "fn": 274,
+    "precision": 0.7776679841897233,
+    "recall": 0.7417530631479736,
+    "f1": 0.7592860588519056,
+    "ap": 0.8325690353339706,
+    "n_gt": 1061,
+    "n_cases": 45
+   },
+   "test": {
+    "threshold": 0.453125,
+    "tp": 424,
+    "fp": 153,
+    "fn": 215,
+    "precision": 0.7348353552859619,
+    "recall": 0.6635367762128326,
+    "f1": 0.6973684210526316,
+    "ap": 0.7494208373079183,
+    "n_gt": 639,
+    "n_pred_total": 17441,
+    "n_cases": 55,
+    "oracle_f1_on_test": {
+     "threshold": 0.4921875,
+     "tp": 410,
+     "fp": 98,
+     "fn": 229,
+     "precision": 0.8070866141732284,
+     "recall": 0.6416275430359938,
+     "f1": 0.7149084568439408,
+     "DIAGNOSTIC_ONLY_tuned_on_test": true
+    }
+   }
+  }
+ },
+ "timing_s": {
+  "train_s": 940.1617710590363,
+  "val_infer_s": 53.12734580039978,
+  "test_infer_s": 66.70857667922974,
+  "total_s": 1060.1933705806732
+ },
+ "seed": 0,
+ "mean_dets_per_test_roi": 317.1090909090909,
+ "peak_gpu_mem_gib": 3.1700544357299805
+}

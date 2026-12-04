@@ -1,0 +1,56 @@
+{
+ "domain": "neuroendocrine_tumor",
+ "config": {
+  "domain": "neuroendocrine_tumor",
+  "iters": 8000,
+  "bs": 8,
+  "lr": 0.01,
+  "workers": 10,
+  "seed": 0,
+  "max_val_cases": 0,
+  "max_test_cases": 0,
+  "tag": ""
+ },
+ "val_source": {
+  "threshold": 0.7352259755134583,
+  "tp": 759,
+  "fp": 214,
+  "fn": 302,
+  "precision": 0.7800616649537513,
+  "recall": 0.7153628652214892,
+  "f1": 0.7463126843657817,
+  "ap": 0.8233313070161402,
+  "n_gt": 1061,
+  "n_cases": 45
+ },
+ "test": {
+  "threshold": 0.7352259755134583,
+  "tp": 429,
+  "fp": 260,
+  "fn": 210,
+  "precision": 0.6226415094339622,
+  "recall": 0.6713615023474179,
+  "f1": 0.6460843373493975,
+  "ap": 0.7057184095308244,
+  "n_gt": 639,
+  "n_pred_total": 10077,
+  "n_cases": 55,
+  "oracle_f1_on_test": {
+   "threshold": 0.7905424237251282,
+   "tp": 403,
+   "fp": 169,
+   "fn": 236,
+   "precision": 0.7045454545454546,
+   "recall": 0.6306729264475743,
+   "f1": 0.6655656482246077
+  }
+ },
+ "timing_s": {
+  "train_s": 491.39679288864136,
+  "val_infer_s": 257.3305814266205,
+  "test_infer_s": 334.61199402809143,
+  "total_s": 1083.4163274765015
+ },
+ "seed": 0,
+ "mean_dets_per_test_roi": 183.21818181818182
+}

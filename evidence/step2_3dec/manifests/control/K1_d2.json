@@ -1,0 +1,32 @@
+{
+ "mode": "control",
+ "K": 1,
+ "draw": 2,
+ "cases": [
+  "370.tiff"
+ ],
+ "labels": {
+  "370.tiff": {
+   "mitosis": [
+    [
+     455.0,
+     3519.0,
+     505.0,
+     3569.0
+    ]
+   ],
+   "imposter": []
+  }
+ },
+ "skip_reason": "k1_threshold_only",
+ "n_mitosis": 1,
+ "n_imposter": 0,
+ "domain": "neuroendocrine_tumor",
+ "split_file": "data/splits/target_neuroendocrine_case_split.json",
+ "split_sha256": "1b587b7c8f60ed417bb1f8cdebe2a46d1e7c07be9f09036678afd5c233ea0c2b",
+ "source_threshold": 0.7352259755134583,
+ "radius_px": 30.0,
+ "git_commit": "78caaeea0a9cc231d6e965fd2788209d27f50de9",
+ "label_source": "control: no human target label; mitosis = M0 detection with score >= source threshold (50 px box centred on it), imposters = none; skip rule copied from the fair manifest",
+ "content_sha256": "1230b5c2d49f1bf1be527a8b7097a7ad287476334ae9d6eec43d222be02bbefd"
+}

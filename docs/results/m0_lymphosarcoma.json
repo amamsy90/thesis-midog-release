@@ -1,0 +1,56 @@
+{
+ "domain": "lymphosarcoma",
+ "config": {
+  "domain": "lymphosarcoma",
+  "iters": 8000,
+  "bs": 8,
+  "lr": 0.01,
+  "workers": 10,
+  "seed": 0,
+  "max_val_cases": 0,
+  "max_test_cases": 0,
+  "tag": ""
+ },
+ "val_source": {
+  "threshold": 0.7279830574989319,
+  "tp": 804,
+  "fp": 214,
+  "fn": 201,
+  "precision": 0.7897838899803536,
+  "recall": 0.8,
+  "f1": 0.7948591201186358,
+  "ap": 0.8617374694908796,
+  "n_gt": 1005,
+  "n_cases": 45
+ },
+ "test": {
+  "threshold": 0.7279830574989319,
+  "tp": 2269,
+  "fp": 289,
+  "fn": 1690,
+  "precision": 0.8870211102423768,
+  "recall": 0.5731245263955544,
+  "f1": 0.6963326684057081,
+  "ap": 0.8110302131587214,
+  "n_gt": 3959,
+  "n_pred_total": 9068,
+  "n_cases": 55,
+  "oracle_f1_on_test": {
+   "threshold": 0.390062153339386,
+   "tp": 3045,
+   "fp": 1103,
+   "fn": 914,
+   "precision": 0.7340887174541948,
+   "recall": 0.7691336196009093,
+   "f1": 0.7512026643641299
+  }
+ },
+ "timing_s": {
+  "train_s": 1670.2710075378418,
+  "val_infer_s": 88.03918552398682,
+  "test_infer_s": 97.40701174736023,
+  "total_s": 1855.7808821201324
+ },
+ "seed": 0,
+ "mean_dets_per_test_roi": 164.87272727272727
+}

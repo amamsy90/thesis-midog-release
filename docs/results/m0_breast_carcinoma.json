@@ -1,0 +1,56 @@
+{
+ "domain": "breast_carcinoma",
+ "config": {
+  "domain": "breast_carcinoma",
+  "iters": 8000,
+  "bs": 8,
+  "lr": 0.01,
+  "workers": 10,
+  "seed": 0,
+  "max_val_cases": 0,
+  "max_test_cases": 0,
+  "tag": ""
+ },
+ "val_source": {
+  "threshold": 0.7595956325531006,
+  "tp": 1089,
+  "fp": 266,
+  "fn": 215,
+  "precision": 0.803690036900369,
+  "recall": 0.8351226993865031,
+  "f1": 0.8191049266641595,
+  "ap": 0.8932539629646752,
+  "n_gt": 1304,
+  "n_cases": 36
+ },
+ "test": {
+  "threshold": 0.7595956325531006,
+  "tp": 1312,
+  "fp": 412,
+  "fn": 409,
+  "precision": 0.7610208816705336,
+  "recall": 0.7623474723997675,
+  "f1": 0.7616835994194484,
+  "ap": 0.8295823816273826,
+  "n_gt": 1721,
+  "n_pred_total": 12770,
+  "n_cases": 150,
+  "oracle_f1_on_test": {
+   "threshold": 0.7264494895935059,
+   "tp": 1360,
+   "fp": 480,
+   "fn": 361,
+   "precision": 0.7391304347826086,
+   "recall": 0.7902382335851249,
+   "f1": 0.7638303847233924
+  }
+ },
+ "timing_s": {
+  "train_s": 1652.420483827591,
+  "val_infer_s": 69.87006139755249,
+  "test_infer_s": 315.34621000289917,
+  "total_s": 2037.7211501598358
+ },
+ "seed": 0,
+ "mean_dets_per_test_roi": 85.13333333333334
+}

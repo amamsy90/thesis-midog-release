@@ -1,0 +1,204 @@
+{
+ "domain": "breast_carcinoma",
+ "detector": "torchvision retinanet_resnet50_fpn_v2 (own training, not the official MIDOG++ model)",
+ "DEBUG_RUN": false,
+ "config": {
+  "domain": "breast_carcinoma",
+  "iters": 8000,
+  "bs": 8,
+  "lr": 0.01,
+  "seed": 0,
+  "classes": 2,
+  "config_name": "retinanet",
+  "max_val_cases": 0,
+  "max_test_cases": 0,
+  "tag": "",
+  "debug": false,
+  "anchor_sizes": [
+   [
+    16,
+    20,
+    25
+   ],
+   [
+    32,
+    40,
+    50
+   ],
+   [
+    64,
+    80,
+    101
+   ],
+   [
+    128,
+    161,
+    203
+   ],
+   [
+    256,
+    322,
+    406
+   ]
+  ],
+  "aspect_ratios": [
+   0.5,
+   1.0,
+   2.0
+  ],
+  "detector_nms": 0.4,
+  "score_thresh": 0.05,
+  "dets_per_img": 100,
+  "tile": 512,
+  "tile_stride": 448,
+  "cross_tile_nms": 0.3,
+  "warmup": 300,
+  "wd": 0.0001,
+  "momentum": 0.9,
+  "clip": 10.0,
+  "amp": "bfloat16",
+  "radii_px": [
+   25.0,
+   30.0
+  ],
+  "weights": "retinanet_resnet50_fpn_v2_coco-5905b1c5.pth",
+  "weights_sha256": "5905b1c544219215e544dbe319720397bc4e68de61a733a59350d7976645b769",
+  "split_file": "data/splits/lodo_breast_carcinoma.json",
+  "split_sha256": "ef1c00aa78fda5d33335ee37000cf4751faa40c7ef72b2b54949422b79cff69c",
+  "manifest_sha256": "cce649749018c9c4aa72887411191573db26b1edefbfefc1e9bd4e5c6421eeaf",
+  "code_sha256": {
+   "scripts/run_retinanet_fold.py": "1180ffe471378c522e54bea3232fe1ebdbd131f95e8e92a84d1d62ab70c320ef",
+   "src/midog_thesis/detection.py": "8cdc20e372a8668cdfdd48fd63c9a3b0995df00c6292ddb9b11096ff866801f5",
+   "src/midog_thesis/det_eval.py": "30b3759e25fc7781a3a86336f6077857300cceb0a4309774972891064f86dacd"
+  },
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130"
+ },
+ "fingerprint": "24537dcb4a6aeeb9935461461390b0a697d7c16ded433283233b6f8eb98f836c",
+ "git": {
+  "commit": "83f35c447f46fe474fc56f3150b4a08b6599ced6",
+  "dirty_tracked_files": []
+ },
+ "val_source": {
+  "threshold": 0.4609375,
+  "tp": 1085,
+  "fp": 275,
+  "fn": 219,
+  "precision": 0.7977941176470589,
+  "recall": 0.8320552147239264,
+  "f1": 0.8145645645645646,
+  "ap": 0.8956437760385727,
+  "n_gt": 1304,
+  "n_cases": 36
+ },
+ "test": {
+  "threshold": 0.4609375,
+  "tp": 1200,
+  "fp": 321,
+  "fn": 521,
+  "precision": 0.7889546351084813,
+  "recall": 0.6972690296339338,
+  "f1": 0.7402837754472548,
+  "ap": 0.819245104116243,
+  "n_gt": 1721,
+  "n_pred_total": 22016,
+  "n_cases": 150,
+  "oracle_f1_on_test": {
+   "threshold": 0.396484375,
+   "tp": 1325,
+   "fp": 470,
+   "fn": 396,
+   "precision": 0.7381615598885793,
+   "recall": 0.7699012202208019,
+   "f1": 0.7536973833902162,
+   "DIAGNOSTIC_ONLY_tuned_on_test": true
+  }
+ },
+ "by_radius": {
+  "radius_25": {
+   "radius_px": 25.0,
+   "val_source": {
+    "threshold": 0.4609375,
+    "tp": 1085,
+    "fp": 275,
+    "fn": 219,
+    "precision": 0.7977941176470589,
+    "recall": 0.8320552147239264,
+    "f1": 0.8145645645645646,
+    "ap": 0.8956437760385727,
+    "n_gt": 1304,
+    "n_cases": 36
+   },
+   "test": {
+    "threshold": 0.4609375,
+    "tp": 1200,
+    "fp": 321,
+    "fn": 521,
+    "precision": 0.7889546351084813,
+    "recall": 0.6972690296339338,
+    "f1": 0.7402837754472548,
+    "ap": 0.819245104116243,
+    "n_gt": 1721,
+    "n_pred_total": 22016,
+    "n_cases": 150,
+    "oracle_f1_on_test": {
+     "threshold": 0.396484375,
+     "tp": 1325,
+     "fp": 470,
+     "fn": 396,
+     "precision": 0.7381615598885793,
+     "recall": 0.7699012202208019,
+     "f1": 0.7536973833902162,
+     "DIAGNOSTIC_ONLY_tuned_on_test": true
+    }
+   }
+  },
+  "radius_30": {
+   "radius_px": 30.0,
+   "val_source": {
+    "threshold": 0.4609375,
+    "tp": 1086,
+    "fp": 274,
+    "fn": 218,
+    "precision": 0.7985294117647059,
+    "recall": 0.8328220858895705,
+    "f1": 0.8153153153153153,
+    "ap": 0.8969888861606035,
+    "n_gt": 1304,
+    "n_cases": 36
+   },
+   "test": {
+    "threshold": 0.4609375,
+    "tp": 1205,
+    "fp": 316,
+    "fn": 516,
+    "precision": 0.7922419460881,
+    "recall": 0.7001743172574085,
+    "f1": 0.7433682911782851,
+    "ap": 0.8266180707978001,
+    "n_gt": 1721,
+    "n_pred_total": 22016,
+    "n_cases": 150,
+    "oracle_f1_on_test": {
+     "threshold": 0.396484375,
+     "tp": 1331,
+     "fp": 464,
+     "fn": 390,
+     "precision": 0.7415041782729805,
+     "recall": 0.7733875653689716,
+     "f1": 0.7571103526734927,
+     "DIAGNOSTIC_ONLY_tuned_on_test": true
+    }
+   }
+  }
+ },
+ "timing_s": {
+  "train_s": 957.7950756549835,
+  "val_infer_s": 42.11475610733032,
+  "test_infer_s": 191.24628376960754,
+  "total_s": 1191.5434246063232
+ },
+ "seed": 0,
+ "mean_dets_per_test_roi": 146.77333333333334,
+ "peak_gpu_mem_gib": 3.170048236846924
+}

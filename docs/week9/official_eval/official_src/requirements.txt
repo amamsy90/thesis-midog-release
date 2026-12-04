@@ -1,0 +1,7 @@
+SimpleITK
+numpy
+psutil
+evalutils==0.5.0
+torchmetrics
+pycocotools
+torchvision

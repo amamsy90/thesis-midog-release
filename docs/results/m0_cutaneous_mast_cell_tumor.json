@@ -1,0 +1,56 @@
+{
+ "domain": "cutaneous_mast_cell_tumor",
+ "config": {
+  "domain": "cutaneous_mast_cell_tumor",
+  "iters": 8000,
+  "bs": 8,
+  "lr": 0.01,
+  "workers": 10,
+  "seed": 0,
+  "max_val_cases": 0,
+  "max_test_cases": 0,
+  "tag": ""
+ },
+ "val_source": {
+  "threshold": 0.8161448836326599,
+  "tp": 687,
+  "fp": 124,
+  "fn": 195,
+  "precision": 0.8471023427866831,
+  "recall": 0.7789115646258503,
+  "f1": 0.8115770821027761,
+  "ap": 0.8868709649513266,
+  "n_gt": 882,
+  "n_cases": 46
+ },
+ "test": {
+  "threshold": 0.8161448836326599,
+  "tp": 1550,
+  "fp": 112,
+  "fn": 777,
+  "precision": 0.9326113116726835,
+  "recall": 0.6660936828534594,
+  "f1": 0.7771371270995237,
+  "ap": 0.8939608929513339,
+  "n_gt": 2327,
+  "n_pred_total": 8706,
+  "n_cases": 50,
+  "oracle_f1_on_test": {
+   "threshold": 0.5951676964759827,
+   "tp": 1901,
+   "fp": 318,
+   "fn": 426,
+   "precision": 0.8566922036953583,
+   "recall": 0.816931671680275,
+   "f1": 0.8363396392432908
+  }
+ },
+ "timing_s": {
+  "train_s": 1680.1522152423859,
+  "val_infer_s": 91.33475852012634,
+  "test_infer_s": 93.34103107452393,
+  "total_s": 1864.899374961853
+ },
+ "seed": 0,
+ "mean_dets_per_test_roi": 174.12
+}

@@ -1,0 +1,13 @@
+B0 check: TP 195 FP 135 (paper 195 / 135); matched old (132, 0.7391664385795593) new (132, 0.7391664385795593)
+matcher reproduces reported TP/FP in 168/168 run-thresholds
+runs where the tie rule changes the matched point: 0
+mean matched FP/case (fair runs): old vs new vs paper
+  B2 K=2: old 4.26  new 4.26  paper 4.29  unreachable 0
+  B2 K=5: old 4.41  new 4.41  paper 4.41  unreachable 0
+  B2 K=10: old 4.49  new 4.49  paper 4.49  unreachable 0
+  B3 K=2: old 4.35  new 4.35  paper 4.36  unreachable 0
+  B3 K=5: old 4.05  new 4.05  paper 4.05  unreachable 0
+  B3 K=10: old 3.85  new 3.85  paper 3.85  unreachable 0
+  M K=2: old 4.58  new 4.58  paper 4.54  unreachable 0
+  M K=5: old 4.57  new 4.57  paper 4.57  unreachable 0
+  M K=10: old 4.13  new 4.13  paper 4.13  unreachable 0

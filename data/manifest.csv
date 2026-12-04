@@ -1,0 +1,504 @@
+file_name,image_id,domain,tumor_type,width,height,n_mitotic,n_hard_negative
+001.tiff,1,breast_carcinoma,human breast cancer,7215,5412,0,4
+002.tiff,2,breast_carcinoma,human breast cancer,7215,5412,9,7
+003.tiff,3,breast_carcinoma,human breast cancer,7215,5412,11,14
+004.tiff,4,breast_carcinoma,human breast cancer,7215,5412,3,16
+005.tiff,5,breast_carcinoma,human breast cancer,7215,5412,3,2
+006.tiff,6,breast_carcinoma,human breast cancer,7215,5412,6,30
+007.tiff,7,breast_carcinoma,human breast cancer,7215,5412,22,18
+008.tiff,8,breast_carcinoma,human breast cancer,7215,5412,6,15
+009.tiff,9,breast_carcinoma,human breast cancer,7215,5412,4,22
+010.tiff,10,breast_carcinoma,human breast cancer,7215,5412,14,16
+011.tiff,11,breast_carcinoma,human breast cancer,7215,5412,3,0
+012.tiff,12,breast_carcinoma,human breast cancer,7215,5412,2,12
+013.tiff,13,breast_carcinoma,human breast cancer,7215,5412,18,15
+014.tiff,14,breast_carcinoma,human breast cancer,7215,5412,8,17
+015.tiff,15,breast_carcinoma,human breast cancer,7215,5412,3,9
+016.tiff,16,breast_carcinoma,human breast cancer,7215,5412,6,26
+017.tiff,17,breast_carcinoma,human breast cancer,7215,5412,3,3
+018.tiff,18,breast_carcinoma,human breast cancer,7215,5412,3,4
+019.tiff,19,breast_carcinoma,human breast cancer,7215,5412,0,7
+020.tiff,20,breast_carcinoma,human breast cancer,7215,5412,14,12
+021.tiff,21,breast_carcinoma,human breast cancer,7215,5412,7,8
+022.tiff,22,breast_carcinoma,human breast cancer,7215,5412,3,5
+023.tiff,23,breast_carcinoma,human breast cancer,7215,5412,12,9
+024.tiff,24,breast_carcinoma,human breast cancer,7215,5412,43,56
+025.tiff,25,breast_carcinoma,human breast cancer,7215,5412,4,6
+026.tiff,26,breast_carcinoma,human breast cancer,7215,5412,0,12
+027.tiff,27,breast_carcinoma,human breast cancer,7215,5412,20,47
+028.tiff,28,breast_carcinoma,human breast cancer,7215,5412,1,1
+029.tiff,29,breast_carcinoma,human breast cancer,7215,5412,3,5
+030.tiff,30,breast_carcinoma,human breast cancer,7215,5412,13,16
+031.tiff,31,breast_carcinoma,human breast cancer,7215,5412,2,11
+032.tiff,32,breast_carcinoma,human breast cancer,7215,5412,11,20
+033.tiff,33,breast_carcinoma,human breast cancer,7215,5412,3,6
+034.tiff,34,breast_carcinoma,human breast cancer,7215,5412,60,46
+035.tiff,35,breast_carcinoma,human breast cancer,7215,5412,7,9
+036.tiff,36,breast_carcinoma,human breast cancer,7215,5412,6,8
+037.tiff,37,breast_carcinoma,human breast cancer,7215,5412,2,5
+038.tiff,38,breast_carcinoma,human breast cancer,7215,5412,7,19
+039.tiff,39,breast_carcinoma,human breast cancer,7215,5412,41,32
+040.tiff,40,breast_carcinoma,human breast cancer,7215,5412,15,43
+041.tiff,41,breast_carcinoma,human breast cancer,7215,5412,4,10
+042.tiff,42,breast_carcinoma,human breast cancer,7215,5412,0,13
+043.tiff,43,breast_carcinoma,human breast cancer,7215,5412,5,15
+044.tiff,44,breast_carcinoma,human breast cancer,7215,5412,0,6
+045.tiff,45,breast_carcinoma,human breast cancer,7215,5412,5,9
+046.tiff,46,breast_carcinoma,human breast cancer,7215,5412,4,8
+047.tiff,47,breast_carcinoma,human breast cancer,7215,5412,8,17
+048.tiff,48,breast_carcinoma,human breast cancer,7215,5412,0,8
+049.tiff,49,breast_carcinoma,human breast cancer,7215,5412,8,12
+050.tiff,50,breast_carcinoma,human breast cancer,7215,5412,19,13
+051.tiff,51,breast_carcinoma,human breast cancer,7094,5370,0,4
+052.tiff,52,breast_carcinoma,human breast cancer,7112,5352,0,9
+053.tiff,53,breast_carcinoma,human breast cancer,7124,5303,0,11
+054.tiff,54,breast_carcinoma,human breast cancer,7170,5350,7,20
+055.tiff,55,breast_carcinoma,human breast cancer,7165,5352,3,5
+056.tiff,56,breast_carcinoma,human breast cancer,7120,5331,8,87
+057.tiff,57,breast_carcinoma,human breast cancer,7135,5330,7,41
+058.tiff,58,breast_carcinoma,human breast cancer,7109,5359,13,18
+059.tiff,59,breast_carcinoma,human breast cancer,7119,5301,11,43
+060.tiff,60,breast_carcinoma,human breast cancer,7122,5295,14,31
+061.tiff,61,breast_carcinoma,human breast cancer,7113,5386,0,12
+062.tiff,62,breast_carcinoma,human breast cancer,7112,5361,8,8
+063.tiff,63,breast_carcinoma,human breast cancer,7116,5320,4,13
+064.tiff,64,breast_carcinoma,human breast cancer,7119,5289,25,34
+065.tiff,65,breast_carcinoma,human breast cancer,7105,5377,1,8
+066.tiff,66,breast_carcinoma,human breast cancer,7126,5342,4,15
+067.tiff,67,breast_carcinoma,human breast cancer,7117,5351,6,11
+068.tiff,68,breast_carcinoma,human breast cancer,7180,5352,0,6
+069.tiff,69,breast_carcinoma,human breast cancer,7133,5293,2,8
+070.tiff,70,breast_carcinoma,human breast cancer,7121,5331,30,31
+071.tiff,71,breast_carcinoma,human breast cancer,7108,5329,22,26
+072.tiff,72,breast_carcinoma,human breast cancer,7119,5308,49,30
+073.tiff,73,breast_carcinoma,human breast cancer,7127,5306,2,20
+074.tiff,74,breast_carcinoma,human breast cancer,7183,5331,1,6
+075.tiff,75,breast_carcinoma,human breast cancer,7185,5351,4,11
+076.tiff,76,breast_carcinoma,human breast cancer,7115,5302,18,9
+077.tiff,77,breast_carcinoma,human breast cancer,7115,5335,0,7
+078.tiff,78,breast_carcinoma,human breast cancer,7117,5296,58,64
+079.tiff,79,breast_carcinoma,human breast cancer,7106,5373,9,53
+080.tiff,80,breast_carcinoma,human breast cancer,7110,5379,2,11
+081.tiff,81,breast_carcinoma,human breast cancer,7092,5340,1,11
+082.tiff,82,breast_carcinoma,human breast cancer,7127,5304,4,12
+083.tiff,83,breast_carcinoma,human breast cancer,7174,5339,23,25
+084.tiff,84,breast_carcinoma,human breast cancer,7095,5360,25,53
+085.tiff,85,breast_carcinoma,human breast cancer,7122,5293,6,7
+086.tiff,86,breast_carcinoma,human breast cancer,7132,5345,21,21
+087.tiff,87,breast_carcinoma,human breast cancer,7106,5337,11,16
+088.tiff,88,breast_carcinoma,human breast cancer,7125,5329,3,3
+089.tiff,89,breast_carcinoma,human breast cancer,7143,5294,1,7
+090.tiff,90,breast_carcinoma,human breast cancer,7175,5350,9,18
+091.tiff,91,breast_carcinoma,human breast cancer,7159,5340,5,16
+092.tiff,92,breast_carcinoma,human breast cancer,7111,5347,12,22
+093.tiff,93,breast_carcinoma,human breast cancer,7118,5288,6,9
+094.tiff,94,breast_carcinoma,human breast cancer,7103,5364,82,102
+095.tiff,95,breast_carcinoma,human breast cancer,7131,5284,1,3
+096.tiff,96,breast_carcinoma,human breast cancer,7121,5353,6,15
+097.tiff,97,breast_carcinoma,human breast cancer,7126,5334,3,5
+098.tiff,98,breast_carcinoma,human breast cancer,7102,5371,9,19
+099.tiff,99,breast_carcinoma,human breast cancer,7114,5337,2,10
+100.tiff,100,breast_carcinoma,human breast cancer,7084,5311,44,40
+101.tiff,101,breast_carcinoma,human breast cancer,6475,4840,5,7
+102.tiff,102,breast_carcinoma,human breast cancer,6465,4827,22,32
+103.tiff,103,breast_carcinoma,human breast cancer,6467,4843,7,13
+104.tiff,104,breast_carcinoma,human breast cancer,6472,4857,4,7
+105.tiff,105,breast_carcinoma,human breast cancer,6460,4870,2,6
+106.tiff,106,breast_carcinoma,human breast cancer,6456,4859,26,23
+107.tiff,107,breast_carcinoma,human breast cancer,6514,4864,17,23
+108.tiff,108,breast_carcinoma,human breast cancer,6447,4893,12,26
+109.tiff,109,breast_carcinoma,human breast cancer,6446,4876,6,19
+110.tiff,110,breast_carcinoma,human breast cancer,6469,4805,4,14
+111.tiff,111,breast_carcinoma,human breast cancer,6469,4825,2,8
+112.tiff,112,breast_carcinoma,human breast cancer,6446,4883,34,54
+113.tiff,113,breast_carcinoma,human breast cancer,6548,4817,14,22
+114.tiff,114,breast_carcinoma,human breast cancer,6500,4856,22,20
+115.tiff,115,breast_carcinoma,human breast cancer,6525,4841,2,9
+116.tiff,116,breast_carcinoma,human breast cancer,6447,4880,8,18
+117.tiff,117,breast_carcinoma,human breast cancer,6485,4793,5,8
+118.tiff,118,breast_carcinoma,human breast cancer,6461,4823,11,20
+119.tiff,119,breast_carcinoma,human breast cancer,6469,4846,1,2
+120.tiff,120,breast_carcinoma,human breast cancer,6463,4857,3,9
+121.tiff,121,breast_carcinoma,human breast cancer,6463,4837,19,48
+122.tiff,122,breast_carcinoma,human breast cancer,6462,4869,6,6
+123.tiff,123,breast_carcinoma,human breast cancer,6476,4828,36,51
+124.tiff,124,breast_carcinoma,human breast cancer,6480,4797,5,5
+125.tiff,125,breast_carcinoma,human breast cancer,6525,4845,6,11
+126.tiff,126,breast_carcinoma,human breast cancer,6439,4844,6,19
+127.tiff,127,breast_carcinoma,human breast cancer,6509,4858,6,7
+128.tiff,128,breast_carcinoma,human breast cancer,6448,4847,30,15
+129.tiff,129,breast_carcinoma,human breast cancer,6463,4837,0,6
+130.tiff,130,breast_carcinoma,human breast cancer,6470,4859,22,10
+131.tiff,131,breast_carcinoma,human breast cancer,6509,4861,23,36
+132.tiff,132,breast_carcinoma,human breast cancer,6452,4882,1,1
+133.tiff,133,breast_carcinoma,human breast cancer,6512,4867,3,13
+134.tiff,134,breast_carcinoma,human breast cancer,6464,4817,74,87
+135.tiff,135,breast_carcinoma,human breast cancer,6516,4853,11,10
+136.tiff,136,breast_carcinoma,human breast cancer,6479,4836,25,18
+137.tiff,137,breast_carcinoma,human breast cancer,6458,4832,4,21
+138.tiff,138,breast_carcinoma,human breast cancer,6448,4885,4,18
+139.tiff,139,breast_carcinoma,human breast cancer,6467,4816,61,39
+140.tiff,140,breast_carcinoma,human breast cancer,6510,4861,19,21
+141.tiff,141,breast_carcinoma,human breast cancer,6458,4827,38,24
+142.tiff,142,breast_carcinoma,human breast cancer,6497,4776,9,13
+143.tiff,143,breast_carcinoma,human breast cancer,6521,4852,5,12
+144.tiff,144,breast_carcinoma,human breast cancer,6446,4889,14,12
+145.tiff,145,breast_carcinoma,human breast cancer,6472,4808,8,13
+146.tiff,146,breast_carcinoma,human breast cancer,6464,4865,5,10
+147.tiff,147,breast_carcinoma,human breast cancer,6504,4866,0,9
+148.tiff,148,breast_carcinoma,human breast cancer,6485,4840,0,5
+149.tiff,149,breast_carcinoma,human breast cancer,6466,4825,31,27
+150.tiff,150,breast_carcinoma,human breast cancer,6467,4862,10,17
+201.tiff,201,lung_carcinoma,canine lung cancer,6577,4933,18,49
+202.tiff,202,lung_carcinoma,canine lung cancer,6577,4933,16,28
+203.tiff,203,lung_carcinoma,canine lung cancer,6577,4933,20,36
+204.tiff,204,lung_carcinoma,canine lung cancer,6577,4933,21,29
+205.tiff,205,lung_carcinoma,canine lung cancer,6577,4933,24,22
+206.tiff,206,lung_carcinoma,canine lung cancer,6577,4933,15,23
+207.tiff,207,lung_carcinoma,canine lung cancer,6577,4933,3,12
+208.tiff,208,lung_carcinoma,canine lung cancer,6577,4933,12,21
+209.tiff,209,lung_carcinoma,canine lung cancer,6577,4933,20,36
+210.tiff,210,lung_carcinoma,canine lung cancer,6577,4933,43,16
+211.tiff,211,lung_carcinoma,canine lung cancer,6577,4933,20,18
+212.tiff,212,lung_carcinoma,canine lung cancer,6577,4933,26,15
+213.tiff,213,lung_carcinoma,canine lung cancer,6577,4933,10,10
+214.tiff,214,lung_carcinoma,canine lung cancer,6577,4933,15,17
+215.tiff,215,lung_carcinoma,canine lung cancer,6577,4933,6,12
+216.tiff,216,lung_carcinoma,canine lung cancer,6577,4933,8,22
+217.tiff,217,lung_carcinoma,canine lung cancer,6577,4933,9,27
+218.tiff,218,lung_carcinoma,canine lung cancer,6577,4933,30,64
+219.tiff,219,lung_carcinoma,canine lung cancer,6577,4933,16,4
+220.tiff,220,lung_carcinoma,canine lung cancer,6577,4933,77,20
+221.tiff,221,lung_carcinoma,canine lung cancer,6577,4933,10,8
+222.tiff,222,lung_carcinoma,canine lung cancer,6577,4933,6,29
+223.tiff,223,lung_carcinoma,canine lung cancer,6577,4933,2,9
+224.tiff,224,lung_carcinoma,canine lung cancer,6577,4933,7,11
+225.tiff,225,lung_carcinoma,canine lung cancer,6577,4933,13,14
+226.tiff,226,lung_carcinoma,canine lung cancer,6577,4933,12,10
+227.tiff,227,lung_carcinoma,canine lung cancer,6577,4933,58,36
+228.tiff,228,lung_carcinoma,canine lung cancer,6577,4933,39,27
+229.tiff,229,lung_carcinoma,canine lung cancer,6577,4933,41,22
+230.tiff,230,lung_carcinoma,canine lung cancer,6577,4933,18,17
+231.tiff,231,lung_carcinoma,canine lung cancer,6577,4933,14,4
+232.tiff,232,lung_carcinoma,canine lung cancer,6577,4933,8,11
+233.tiff,233,lung_carcinoma,canine lung cancer,6577,4933,18,23
+234.tiff,234,lung_carcinoma,canine lung cancer,6577,4933,7,8
+235.tiff,235,lung_carcinoma,canine lung cancer,6577,4933,22,27
+236.tiff,236,lung_carcinoma,canine lung cancer,6577,4933,2,13
+237.tiff,237,lung_carcinoma,canine lung cancer,6577,4933,29,22
+238.tiff,238,lung_carcinoma,canine lung cancer,6577,4933,60,30
+239.tiff,239,lung_carcinoma,canine lung cancer,6577,4933,12,25
+240.tiff,240,lung_carcinoma,canine lung cancer,6577,4933,18,20
+241.tiff,241,lung_carcinoma,canine lung cancer,6577,4933,14,41
+242.tiff,242,lung_carcinoma,canine lung cancer,6577,4933,27,37
+243.tiff,243,lung_carcinoma,canine lung cancer,6577,4933,2,9
+244.tiff,244,lung_carcinoma,canine lung cancer,6577,4933,7,17
+245.tiff,245,lymphosarcoma,canine lymphosarcoma,6577,4933,90,70
+246.tiff,246,lymphosarcoma,canine lymphosarcoma,6577,4933,116,123
+247.tiff,247,lymphosarcoma,canine lymphosarcoma,6577,4933,15,68
+248.tiff,248,lymphosarcoma,canine lymphosarcoma,6577,4933,104,98
+249.tiff,249,lymphosarcoma,canine lymphosarcoma,6577,4933,112,114
+250.tiff,250,lymphosarcoma,canine lymphosarcoma,6577,4933,140,213
+251.tiff,251,lymphosarcoma,canine lymphosarcoma,6577,4933,42,63
+252.tiff,252,lymphosarcoma,canine lymphosarcoma,6577,4933,30,39
+253.tiff,253,lymphosarcoma,canine lymphosarcoma,6577,4933,69,30
+254.tiff,254,lymphosarcoma,canine lymphosarcoma,6577,4933,35,72
+255.tiff,255,lymphosarcoma,canine lymphosarcoma,6577,4933,103,85
+256.tiff,256,lymphosarcoma,canine lymphosarcoma,6577,4933,49,53
+257.tiff,257,lymphosarcoma,canine lymphosarcoma,6577,4933,20,34
+258.tiff,258,lymphosarcoma,canine lymphosarcoma,6577,4933,24,117
+259.tiff,259,lymphosarcoma,canine lymphosarcoma,6577,4933,50,77
+260.tiff,260,lymphosarcoma,canine lymphosarcoma,6577,4933,53,73
+261.tiff,261,lymphosarcoma,canine lymphosarcoma,6577,4933,50,37
+262.tiff,262,lymphosarcoma,canine lymphosarcoma,6577,4933,107,72
+263.tiff,263,lymphosarcoma,canine lymphosarcoma,6577,4933,83,88
+264.tiff,264,lymphosarcoma,canine lymphosarcoma,6577,4933,39,73
+265.tiff,265,lymphosarcoma,canine lymphosarcoma,6577,4933,14,9
+266.tiff,266,lymphosarcoma,canine lymphosarcoma,6577,4933,55,38
+267.tiff,267,lymphosarcoma,canine lymphosarcoma,6577,4933,101,89
+268.tiff,268,lymphosarcoma,canine lymphosarcoma,6577,4933,163,107
+269.tiff,269,lymphosarcoma,canine lymphosarcoma,6577,4933,59,124
+270.tiff,270,lymphosarcoma,canine lymphosarcoma,6577,4933,90,142
+271.tiff,271,lymphosarcoma,canine lymphosarcoma,6577,4933,112,115
+272.tiff,272,lymphosarcoma,canine lymphosarcoma,6577,4933,153,74
+273.tiff,273,lymphosarcoma,canine lymphosarcoma,6577,4933,55,69
+274.tiff,274,lymphosarcoma,canine lymphosarcoma,6577,4933,7,16
+275.tiff,275,lymphosarcoma,canine lymphosarcoma,6577,4933,26,84
+276.tiff,276,lymphosarcoma,canine lymphosarcoma,6577,4933,7,19
+277.tiff,277,lymphosarcoma,canine lymphosarcoma,6577,4933,45,53
+278.tiff,278,lymphosarcoma,canine lymphosarcoma,6577,4933,69,91
+279.tiff,279,lymphosarcoma,canine lymphosarcoma,6577,4933,18,23
+280.tiff,280,lymphosarcoma,canine lymphosarcoma,6577,4933,109,84
+281.tiff,281,lymphosarcoma,canine lymphosarcoma,6577,4933,40,33
+282.tiff,282,lymphosarcoma,canine lymphosarcoma,6577,4933,43,33
+283.tiff,283,lymphosarcoma,canine lymphosarcoma,6577,4933,131,94
+284.tiff,284,lymphosarcoma,canine lymphosarcoma,6577,4933,75,47
+285.tiff,285,lymphosarcoma,canine lymphosarcoma,6577,4933,70,50
+286.tiff,286,lymphosarcoma,canine lymphosarcoma,6577,4933,66,83
+287.tiff,287,lymphosarcoma,canine lymphosarcoma,6577,4933,62,75
+288.tiff,288,lymphosarcoma,canine lymphosarcoma,6577,4933,193,143
+289.tiff,289,lymphosarcoma,canine lymphosarcoma,6577,4933,18,54
+290.tiff,290,lymphosarcoma,canine lymphosarcoma,6577,4933,200,243
+291.tiff,291,lymphosarcoma,canine lymphosarcoma,6577,4933,87,104
+292.tiff,292,lymphosarcoma,canine lymphosarcoma,6577,4933,96,90
+293.tiff,293,lymphosarcoma,canine lymphosarcoma,6577,4933,105,81
+294.tiff,294,lymphosarcoma,canine lymphosarcoma,6577,4933,31,39
+295.tiff,295,lymphosarcoma,canine lymphosarcoma,6577,4933,106,93
+296.tiff,296,lymphosarcoma,canine lymphosarcoma,6577,4933,18,29
+297.tiff,297,lymphosarcoma,canine lymphosarcoma,6577,4933,36,65
+298.tiff,298,lymphosarcoma,canine lymphosarcoma,6577,4933,70,77
+299.tiff,299,lymphosarcoma,canine lymphosarcoma,6577,4933,98,88
+300.tiff,300,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,181,85
+301.tiff,301,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,218,109
+302.tiff,302,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,3,25
+303.tiff,303,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,169,90
+304.tiff,304,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,13,8
+305.tiff,305,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,33,24
+306.tiff,306,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,1,3
+307.tiff,307,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,157,45
+308.tiff,308,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,3,4
+309.tiff,309,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,201,35
+310.tiff,310,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,20,9
+311.tiff,311,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,9,27
+312.tiff,312,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,18,9
+313.tiff,313,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,4,5
+314.tiff,314,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,6,6
+315.tiff,315,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,1,14
+316.tiff,316,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,8,6
+317.tiff,317,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,4,1
+318.tiff,318,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,97,50
+319.tiff,319,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6445,4835,10,10
+320.tiff,320,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,2,4
+321.tiff,321,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,27,52
+322.tiff,322,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,23,21
+323.tiff,323,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,7,34
+324.tiff,324,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,2,5
+325.tiff,325,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,210,65
+326.tiff,326,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,10,7
+327.tiff,327,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,3,1
+328.tiff,328,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,130,84
+329.tiff,329,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,4,15
+330.tiff,330,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,7,7
+331.tiff,331,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,36,52
+332.tiff,332,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,9,7
+333.tiff,333,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,14,15
+334.tiff,334,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,20,9
+335.tiff,335,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,6,3
+336.tiff,336,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,3,5
+337.tiff,337,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,30,26
+338.tiff,338,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,7,7
+339.tiff,339,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,15,12
+340.tiff,340,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,66,25
+341.tiff,341,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,23,38
+342.tiff,342,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,16,12
+343.tiff,343,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,37,55
+344.tiff,344,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,44,38
+345.tiff,345,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,191,48
+346.tiff,346,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,164,92
+347.tiff,347,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,8,30
+348.tiff,348,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,4,4
+349.tiff,349,cutaneous_mast_cell_tumor,canine cutaneous mast cell tumor,6447,4835,53,28
+350.tiff,350,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,4,16
+351.tiff,351,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,4,57
+352.tiff,352,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,7,27
+353.tiff,353,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,63,40
+354.tiff,354,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,1,14
+355.tiff,355,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,4,36
+356.tiff,356,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,18,68
+357.tiff,357,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,1,22
+358.tiff,358,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,0,28
+359.tiff,359,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,1,11
+360.tiff,360,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,2,4
+361.tiff,361,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,4,122
+362.tiff,362,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,4,5
+363.tiff,363,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,11,21
+364.tiff,364,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,23,20
+365.tiff,365,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,8,14
+366.tiff,366,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,4,10
+367.tiff,367,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,3,37
+368.tiff,368,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,0,5
+369.tiff,369,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,2,65
+370.tiff,370,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,1,6
+371.tiff,371,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,3,20
+372.tiff,372,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,1,8
+373.tiff,373,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,3,16
+374.tiff,374,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,10,19
+375.tiff,375,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,7,34
+376.tiff,376,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,6,20
+377.tiff,377,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,5,39
+378.tiff,378,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,4,1
+379.tiff,379,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,4,49
+380.tiff,380,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,5,28
+381.tiff,381,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,7,9
+382.tiff,382,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,2,16
+383.tiff,383,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,4,39
+384.tiff,384,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,0,71
+385.tiff,385,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,4,64
+386.tiff,386,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,2,8
+387.tiff,387,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,1,17
+388.tiff,388,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,0,15
+389.tiff,389,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,15,18
+390.tiff,390,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,6,21
+391.tiff,391,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,7,20
+392.tiff,392,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,6,23
+393.tiff,393,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,0,12
+394.tiff,394,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,5,31
+395.tiff,395,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,8,153
+396.tiff,396,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,0,22
+397.tiff,397,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,0,18
+398.tiff,398,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,9,28
+399.tiff,399,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,8,31
+400.tiff,400,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,104,70
+401.tiff,401,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,19,28
+402.tiff,402,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,105,79
+403.tiff,403,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,53,47
+404.tiff,404,neuroendocrine_tumor,human neuroendocrine tumor,7215,5412,61,59
+405.tiff,405,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,14,19
+406.tiff,406,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,6,43
+407.tiff,407,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,9,16
+408.tiff,408,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,4,5
+409.tiff,409,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,3,12
+410.tiff,410,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,17,10
+411.tiff,411,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,3,2
+412.tiff,412,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,12,21
+413.tiff,413,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,2,35
+414.tiff,414,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,10,17
+415.tiff,415,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,2,1
+416.tiff,416,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,1,14
+417.tiff,417,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,2,63
+418.tiff,418,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,2,7
+419.tiff,419,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,3,5
+420.tiff,420,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,5,8
+421.tiff,421,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,58,53
+422.tiff,422,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,6,23
+423.tiff,423,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,8,16
+424.tiff,424,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,11,10
+425.tiff,425,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,17,8
+426.tiff,426,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,11,9
+427.tiff,427,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,8,16
+428.tiff,428,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,10,28
+429.tiff,429,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,9,11
+430.tiff,430,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,6,14
+431.tiff,431,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,12,13
+432.tiff,432,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,3,28
+433.tiff,433,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,6,20
+434.tiff,434,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,5,8
+435.tiff,435,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,53,85
+436.tiff,436,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,19,37
+437.tiff,437,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,8,11
+438.tiff,438,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,4,20
+439.tiff,439,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,9,12
+440.tiff,440,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,47,20
+441.tiff,441,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,5,11
+442.tiff,442,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,4,9
+443.tiff,443,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,1,6
+444.tiff,444,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,18,35
+445.tiff,445,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,0,14
+446.tiff,446,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,10,12
+447.tiff,447,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,6,17
+448.tiff,448,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,57,30
+449.tiff,449,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,11,14
+450.tiff,450,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,14,42
+451.tiff,451,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,3,3
+452.tiff,452,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,13,26
+453.tiff,453,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,9,33
+454.tiff,454,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,11,32
+455.tiff,455,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,13,26
+456.tiff,456,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,11,12
+457.tiff,457,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,4,6
+458.tiff,458,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,58,50
+459.tiff,459,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,131,90
+460.tiff,460,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,36,40
+461.tiff,461,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,11,41
+462.tiff,462,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,15,37
+463.tiff,463,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,16,50
+464.tiff,464,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,5,10
+465.tiff,465,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,1,12
+466.tiff,466,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,4,30
+467.tiff,467,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,8,6
+468.tiff,468,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,10,50
+469.tiff,469,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,17,11
+470.tiff,470,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,17,87
+471.tiff,471,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,18,21
+472.tiff,472,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,13,27
+473.tiff,473,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,26,11
+474.tiff,474,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,12,16
+475.tiff,475,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,6,20
+476.tiff,476,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,21,69
+477.tiff,477,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,3,57
+478.tiff,478,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,1,5
+479.tiff,479,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,3,16
+480.tiff,480,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,1,12
+481.tiff,481,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,5,26
+482.tiff,482,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,9,36
+483.tiff,483,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,3,60
+484.tiff,484,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,1,30
+485.tiff,485,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,12,25
+486.tiff,486,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,16,8
+487.tiff,487,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,7,14
+488.tiff,488,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,1,22
+489.tiff,489,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,15,35
+490.tiff,490,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,11,14
+491.tiff,491,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,4,10
+492.tiff,492,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,15,11
+493.tiff,493,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,5,11
+494.tiff,494,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,4,6
+495.tiff,495,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,1,3
+496.tiff,496,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,6,21
+497.tiff,497,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,0,9
+498.tiff,498,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,7,48
+499.tiff,499,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,62,56
+500.tiff,500,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,10,13
+501.tiff,501,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,8,34
+502.tiff,502,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,26,14
+503.tiff,503,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,3,24
+504.tiff,504,soft_tissue_sarcoma,canine soft tissue sarcoma,6577,4933,27,29
+505.tiff,505,melanoma,human melanoma,7215,5412,2,10
+506.tiff,506,melanoma,human melanoma,7215,5412,12,12
+507.tiff,507,melanoma,human melanoma,7215,5412,0,5
+508.tiff,508,melanoma,human melanoma,7215,5412,2,0
+509.tiff,509,melanoma,human melanoma,7215,5412,18,12
+510.tiff,510,melanoma,human melanoma,7215,5412,7,6
+511.tiff,511,melanoma,human melanoma,7215,5412,1,4
+512.tiff,512,melanoma,human melanoma,7215,5412,0,1
+513.tiff,513,melanoma,human melanoma,7215,5412,1,3
+514.tiff,514,melanoma,human melanoma,7215,5412,11,21
+515.tiff,515,melanoma,human melanoma,7215,5412,5,8
+516.tiff,516,melanoma,human melanoma,7215,5412,0,4
+517.tiff,517,melanoma,human melanoma,7215,5412,10,13
+518.tiff,518,melanoma,human melanoma,7215,5412,3,3
+519.tiff,519,melanoma,human melanoma,7215,5412,13,16
+520.tiff,520,melanoma,human melanoma,7215,5412,23,22
+521.tiff,521,melanoma,human melanoma,7215,5412,0,2
+522.tiff,522,melanoma,human melanoma,7215,5412,1,5
+523.tiff,523,melanoma,human melanoma,7215,5412,25,25
+524.tiff,524,melanoma,human melanoma,7215,5412,15,13
+525.tiff,525,melanoma,human melanoma,7215,5412,10,8
+526.tiff,526,melanoma,human melanoma,7215,5412,69,44
+527.tiff,527,melanoma,human melanoma,7215,5412,43,99
+528.tiff,528,melanoma,human melanoma,7215,5412,52,25
+529.tiff,529,melanoma,human melanoma,7215,5412,20,25
+530.tiff,530,melanoma,human melanoma,7215,5412,6,12
+531.tiff,531,melanoma,human melanoma,7215,5412,13,6
+532.tiff,532,melanoma,human melanoma,7215,5412,10,5
+533.tiff,533,melanoma,human melanoma,7215,5412,23,19
+534.tiff,534,melanoma,human melanoma,7215,5412,1,5
+535.tiff,535,melanoma,human melanoma,7215,5412,131,26
+536.tiff,536,melanoma,human melanoma,7215,5412,5,7
+537.tiff,537,melanoma,human melanoma,7215,5412,11,6
+538.tiff,538,melanoma,human melanoma,7215,5412,5,4
+539.tiff,539,melanoma,human melanoma,7215,5412,27,19
+540.tiff,540,melanoma,human melanoma,7215,5412,7,14
+541.tiff,541,melanoma,human melanoma,7215,5412,2,14
+542.tiff,542,melanoma,human melanoma,7215,5412,57,54
+543.tiff,543,melanoma,human melanoma,7215,5412,3,5
+544.tiff,544,melanoma,human melanoma,7215,5412,34,27
+545.tiff,545,melanoma,human melanoma,7215,5412,4,18
+546.tiff,546,melanoma,human melanoma,7215,5412,28,36
+547.tiff,547,melanoma,human melanoma,7215,5412,6,10
+548.tiff,548,melanoma,human melanoma,7215,5412,239,118
+549.tiff,549,melanoma,human melanoma,7215,5412,28,8
+550.tiff,550,melanoma,human melanoma,7215,5412,40,38
+551.tiff,551,melanoma,human melanoma,7215,5412,26,37
+552.tiff,552,melanoma,human melanoma,7215,5412,79,45
+553.tiff,553,melanoma,human melanoma,7215,5412,22,6

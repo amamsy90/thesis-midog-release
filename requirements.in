@@ -1,0 +1,28 @@
+# Editable high-level deps — prefer installing via:
+#   uv sync
+# Torch is intentionally NOT listed here; install on the NVIDIA Ubuntu laptop
+# with the matching CUDA index (see docs/NVIDIA_LAPTOP_HANDOFF.md).
+#
+# On this AMD Windows PC (CPU-only): optional CPU torch for smoke tests only:
+#   uv pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+hydra-core>=1.3
+omegaconf>=2.3
+wandb>=0.16
+mlflow>=2.10
+dvc>=3.0
+numpy>=1.26
+pandas>=2.0
+pyarrow>=14.0
+scikit-learn>=1.3
+scipy>=1.11
+statsmodels>=0.14
+matplotlib>=3.8
+tifffile>=2023.7
+Pillow>=10.0
+tqdm>=4.66
+rich>=13.0
+pyyaml>=6.0
+huggingface-hub>=0.20
+# torch and torchvision: install together from the CUDA index on the NVIDIA laptop.
+# detection.py imports torchvision; do not pin a CUDA wheel in this file.

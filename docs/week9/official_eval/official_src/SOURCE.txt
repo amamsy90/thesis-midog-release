@@ -1,0 +1,1 @@
+MIDOG25_T1_evaluation_docker commit 5a872debbeda17e0475099e268f204766ee75ea9 (2025-12-30). Unmodified copies.

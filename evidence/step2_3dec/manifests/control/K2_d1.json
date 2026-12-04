@@ -1,0 +1,122 @@
+{
+ "mode": "control",
+ "K": 2,
+ "draw": 1,
+ "cases": [
+  "377.tiff",
+  "397.tiff"
+ ],
+ "labels": {
+  "377.tiff": {
+   "mitosis": [
+    [
+     1392.5,
+     3537.0,
+     1442.5,
+     3587.0
+    ],
+    [
+     1998.0,
+     1386.0,
+     2048.0,
+     1436.0
+    ],
+    [
+     5112.0,
+     1775.0,
+     5162.0,
+     1825.0
+    ],
+    [
+     1546.0,
+     3829.0,
+     1596.0,
+     3879.0
+    ],
+    [
+     1519.0,
+     3825.0,
+     1569.0,
+     3875.0
+    ],
+    [
+     1969.0,
+     3827.0,
+     2019.0,
+     3877.0
+    ],
+    [
+     4473.0,
+     -6.875,
+     4523.0,
+     43.125
+    ],
+    [
+     1882.5,
+     3949.0,
+     1932.5,
+     3999.0
+    ],
+    [
+     1745.0,
+     4099.0,
+     1795.0,
+     4149.0
+    ],
+    [
+     6936.0,
+     919.0,
+     6986.0,
+     969.0
+    ],
+    [
+     2397.0,
+     3753.0,
+     2447.0,
+     3803.0
+    ],
+    [
+     4453.0,
+     223.0,
+     4503.0,
+     273.0
+    ],
+    [
+     723.0,
+     1701.0,
+     773.0,
+     1751.0
+    ]
+   ],
+   "imposter": []
+  },
+  "397.tiff": {
+   "mitosis": [
+    [
+     4176.0,
+     2073.0,
+     4226.0,
+     2123.0
+    ],
+    [
+     3015.0,
+     815.0,
+     3065.0,
+     865.0
+    ]
+   ],
+   "imposter": []
+  }
+ },
+ "skip_reason": null,
+ "n_mitosis": 15,
+ "n_imposter": 0,
+ "domain": "neuroendocrine_tumor",
+ "split_file": "data/splits/target_neuroendocrine_case_split.json",
+ "split_sha256": "1b587b7c8f60ed417bb1f8cdebe2a46d1e7c07be9f09036678afd5c233ea0c2b",
+ "source_threshold": 0.7352259755134583,
+ "radius_px": 30.0,
+ "git_commit": "78caaeea0a9cc231d6e965fd2788209d27f50de9",
+ "label_source": "control: no human target label; mitosis = M0 detection with score >= source threshold (50 px box centred on it), imposters = none; skip rule copied from the fair manifest",
+ "content_sha256": "b07dddd2017b3514c1d225124c9bf64952aa13436ad21ca92b70b89188730fe1"
+}

@@ -1,0 +1,80 @@
+{
+ "mode": "control",
+ "K": 2,
+ "draw": 2,
+ "cases": [
+  "351.tiff",
+  "370.tiff"
+ ],
+ "labels": {
+  "351.tiff": {
+   "mitosis": [
+    [
+     3867.0,
+     855.0,
+     3917.0,
+     905.0
+    ],
+    [
+     53.0,
+     4689.0,
+     103.0,
+     4739.0
+    ],
+    [
+     3663.5,
+     2837.0,
+     3713.5,
+     2887.0
+    ],
+    [
+     2708.75,
+     4921.75,
+     2758.75,
+     4971.75
+    ],
+    [
+     6205.0,
+     3339.0,
+     6255.0,
+     3389.0
+    ],
+    [
+     5377.0,
+     2397.0,
+     5427.0,
+     2447.0
+    ],
+    [
+     1451.0,
+     5010.0,
+     1501.0,
+     5060.0
+    ]
+   ],
+   "imposter": []
+  },
+  "370.tiff": {
+   "mitosis": [
+    [
+     455.0,
+     3519.0,
+     505.0,
+     3569.0
+    ]
+   ],
+   "imposter": []
+  }
+ },
+ "skip_reason": null,
+ "n_mitosis": 8,
+ "n_imposter": 0,
+ "domain": "neuroendocrine_tumor",
+ "split_file": "data/splits/target_neuroendocrine_case_split.json",
+ "split_sha256": "1b587b7c8f60ed417bb1f8cdebe2a46d1e7c07be9f09036678afd5c233ea0c2b",
+ "source_threshold": 0.7352259755134583,
+ "radius_px": 30.0,
+ "git_commit": "78caaeea0a9cc231d6e965fd2788209d27f50de9",
+ "label_source": "control: no human target label; mitosis = M0 detection with score >= source threshold (50 px box centred on it), imposters = none; skip rule copied from the fair manifest",
+ "content_sha256": "d3e0407ea0f1f9b2c4b6769a1645edf79489bb026b0a46a035164ef12dab1d76"
+}

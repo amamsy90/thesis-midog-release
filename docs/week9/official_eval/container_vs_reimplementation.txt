@@ -1,0 +1,9 @@
+official evaluate.py (path constants changed) vs official_style_eval.py, R=30 px / 0.25 um/px, official-grid threshold
+domain | evaluate.py P R F1 AP | official_style_eval.py P R F1 AP | max abs diff
+breast_carcinoma 0.7622 0.7635 0.7628 0.8263 | 0.7622 0.7635 0.7628 0.8263 | 0.00000
+cutaneous_mast_cell_tumor 0.9347 0.6639 0.7764 0.8894 | 0.9347 0.6639 0.7764 0.8894 | 0.00000
+lung_carcinoma 0.7563 0.5591 0.6429 0.7132 | 0.7563 0.5591 0.6429 0.7132 | 0.00000
+lymphosarcoma 0.8949 0.5638 0.6918 0.8064 | 0.8949 0.5638 0.6918 0.8064 | 0.00000
+melanoma 0.8479 0.7852 0.8153 0.8827 | 0.8479 0.7852 0.8153 0.8827 | 0.00000
+neuroendocrine_tumor 0.6195 0.6776 0.6472 0.7032 | 0.6195 0.6776 0.6472 0.7032 | 0.00000
+soft_tissue_sarcoma 0.7416 0.8437 0.7894 0.8721 | 0.7416 0.8437 0.7894 0.8721 | 0.00000

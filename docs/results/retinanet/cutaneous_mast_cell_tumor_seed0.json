@@ -1,0 +1,204 @@
+{
+ "domain": "cutaneous_mast_cell_tumor",
+ "detector": "torchvision retinanet_resnet50_fpn_v2 (own training, not the official MIDOG++ model)",
+ "DEBUG_RUN": false,
+ "config": {
+  "domain": "cutaneous_mast_cell_tumor",
+  "iters": 8000,
+  "bs": 8,
+  "lr": 0.01,
+  "seed": 0,
+  "classes": 2,
+  "config_name": "retinanet",
+  "max_val_cases": 0,
+  "max_test_cases": 0,
+  "tag": "",
+  "debug": false,
+  "anchor_sizes": [
+   [
+    16,
+    20,
+    25
+   ],
+   [
+    32,
+    40,
+    50
+   ],
+   [
+    64,
+    80,
+    101
+   ],
+   [
+    128,
+    161,
+    203
+   ],
+   [
+    256,
+    322,
+    406
+   ]
+  ],
+  "aspect_ratios": [
+   0.5,
+   1.0,
+   2.0
+  ],
+  "detector_nms": 0.4,
+  "score_thresh": 0.05,
+  "dets_per_img": 100,
+  "tile": 512,
+  "tile_stride": 448,
+  "cross_tile_nms": 0.3,
+  "warmup": 300,
+  "wd": 0.0001,
+  "momentum": 0.9,
+  "clip": 10.0,
+  "amp": "bfloat16",
+  "radii_px": [
+   25.0,
+   30.0
+  ],
+  "weights": "retinanet_resnet50_fpn_v2_coco-5905b1c5.pth",
+  "weights_sha256": "5905b1c544219215e544dbe319720397bc4e68de61a733a59350d7976645b769",
+  "split_file": "data/splits/lodo_cutaneous_mast_cell_tumor.json",
+  "split_sha256": "70e9e69dd45b4bb9cef8434ed7a1f502a641bac18f4717a27645d4a23d8f850c",
+  "manifest_sha256": "cce649749018c9c4aa72887411191573db26b1edefbfefc1e9bd4e5c6421eeaf",
+  "code_sha256": {
+   "scripts/run_retinanet_fold.py": "1180ffe471378c522e54bea3232fe1ebdbd131f95e8e92a84d1d62ab70c320ef",
+   "src/midog_thesis/detection.py": "8cdc20e372a8668cdfdd48fd63c9a3b0995df00c6292ddb9b11096ff866801f5",
+   "src/midog_thesis/det_eval.py": "30b3759e25fc7781a3a86336f6077857300cceb0a4309774972891064f86dacd"
+  },
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130"
+ },
+ "fingerprint": "5040d4b284944e50b8df396b2c9a838d9d25eebde18cd2ce4fa44b07e771593b",
+ "git": {
+  "commit": "83f35c447f46fe474fc56f3150b4a08b6599ced6",
+  "dirty_tracked_files": []
+ },
+ "val_source": {
+  "threshold": 0.4609375,
+  "tp": 708,
+  "fp": 182,
+  "fn": 174,
+  "precision": 0.7955056179775281,
+  "recall": 0.8027210884353742,
+  "f1": 0.7990970654627538,
+  "ap": 0.8751660064061143,
+  "n_gt": 882,
+  "n_cases": 46
+ },
+ "test": {
+  "threshold": 0.4609375,
+  "tp": 1602,
+  "fp": 121,
+  "fn": 725,
+  "precision": 0.9297736506094022,
+  "recall": 0.6884400515685432,
+  "f1": 0.7911111111111111,
+  "ap": 0.8965983388917167,
+  "n_gt": 2327,
+  "n_pred_total": 17679,
+  "n_cases": 50,
+  "oracle_f1_on_test": {
+   "threshold": 0.35546875,
+   "tp": 1858,
+   "fp": 315,
+   "fn": 469,
+   "precision": 0.8550391164289002,
+   "recall": 0.7984529437043404,
+   "f1": 0.8257777777777778,
+   "DIAGNOSTIC_ONLY_tuned_on_test": true
+  }
+ },
+ "by_radius": {
+  "radius_25": {
+   "radius_px": 25.0,
+   "val_source": {
+    "threshold": 0.4609375,
+    "tp": 708,
+    "fp": 182,
+    "fn": 174,
+    "precision": 0.7955056179775281,
+    "recall": 0.8027210884353742,
+    "f1": 0.7990970654627538,
+    "ap": 0.8751660064061143,
+    "n_gt": 882,
+    "n_cases": 46
+   },
+   "test": {
+    "threshold": 0.4609375,
+    "tp": 1602,
+    "fp": 121,
+    "fn": 725,
+    "precision": 0.9297736506094022,
+    "recall": 0.6884400515685432,
+    "f1": 0.7911111111111111,
+    "ap": 0.8965983388917167,
+    "n_gt": 2327,
+    "n_pred_total": 17679,
+    "n_cases": 50,
+    "oracle_f1_on_test": {
+     "threshold": 0.35546875,
+     "tp": 1858,
+     "fp": 315,
+     "fn": 469,
+     "precision": 0.8550391164289002,
+     "recall": 0.7984529437043404,
+     "f1": 0.8257777777777778,
+     "DIAGNOSTIC_ONLY_tuned_on_test": true
+    }
+   }
+  },
+  "radius_30": {
+   "radius_px": 30.0,
+   "val_source": {
+    "threshold": 0.4609375,
+    "tp": 709,
+    "fp": 181,
+    "fn": 173,
+    "precision": 0.7966292134831461,
+    "recall": 0.8038548752834467,
+    "f1": 0.8002257336343115,
+    "ap": 0.8768097590837238,
+    "n_gt": 882,
+    "n_cases": 46
+   },
+   "test": {
+    "threshold": 0.4609375,
+    "tp": 1603,
+    "fp": 120,
+    "fn": 724,
+    "precision": 0.930354033662217,
+    "recall": 0.6888697894284487,
+    "f1": 0.7916049382716049,
+    "ap": 0.8972827128223668,
+    "n_gt": 2327,
+    "n_pred_total": 17679,
+    "n_cases": 50,
+    "oracle_f1_on_test": {
+     "threshold": 0.35546875,
+     "tp": 1859,
+     "fp": 314,
+     "fn": 468,
+     "precision": 0.8554993097100783,
+     "recall": 0.7988826815642458,
+     "f1": 0.8262222222222223,
+     "DIAGNOSTIC_ONLY_tuned_on_test": true
+    }
+   }
+  }
+ },
+ "timing_s": {
+  "train_s": 947.310925245285,
+  "val_infer_s": 57.253276109695435,
+  "test_infer_s": 54.677276849746704,
+  "total_s": 1059.754756450653
+ },
+ "seed": 0,
+ "mean_dets_per_test_roi": 353.58,
+ "peak_gpu_mem_gib": 3.1700940132141113
+}

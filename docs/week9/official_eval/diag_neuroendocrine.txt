@@ -1,0 +1,16 @@
+val cases 45
+thr 0.600 val F1 official-count 0.7379 (tp 839 fp 374 fn 222) | her-count 0.7379 (tp 839 fp 374 fn 222)
+thr 0.658 val F1 official-count 0.7486 (tp 807 fp 288 fn 254) | her-count 0.7486 (tp 807 fp 288 fn 254)
+thr 0.700 val F1 official-count 0.7441 (tp 778 fp 252 fn 283) | her-count 0.7441 (tp 778 fp 252 fn 283)
+thr 0.730 val F1 official-count 0.7485 (tp 765 fp 218 fn 296) | her-count 0.7485 (tp 765 fp 218 fn 296)
+thr 0.735 val F1 official-count 0.7483 (tp 761 fp 212 fn 300) | her-count 0.7483 (tp 761 fp 212 fn 300)
+thr 0.760 val F1 official-count 0.7432 (tp 741 fp 192 fn 320) | her-count 0.7432 (tp 741 fp 192 fn 320)
+thr 0.800 val F1 official-count 0.7300 (tp 695 fp 148 fn 366) | her-count 0.7300 (tp 695 fp 148 fn 366)
+TP count, same threshold 0.5 strict '>' vs hers: per domain at R30
+breast_carcinoma             official TP 1518 hers TP 1518 diff 0
+cutaneous_mast_cell_tumor    official TP 1978 hers TP 1978 diff 0
+lung_carcinoma               official TP 689 hers TP 689 diff 0
+lymphosarcoma                official TP 2803 hers TP 2803 diff 0
+melanoma                     official TP 1017 hers TP 1017 diff 0
+neuroendocrine_tumor         official TP 498 hers TP 498 diff 0
+soft_tissue_sarcoma          official TP 1160 hers TP 1160 diff 0

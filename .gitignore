@@ -1,0 +1,80 @@
+# Python / tooling
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+*.egg
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Experiment tracking / logs
+wandb/
+mlruns/
+*.log
+.hydra/
+
+# Large data & caches (keep directory markers)
+data/raw/**
+!data/raw/
+!data/raw/.gitkeep
+!data/raw/README.md
+data/caches/**
+!data/caches/
+!data/caches/.gitkeep
+data/processed/**
+!data/processed/
+!data/processed/.gitkeep
+
+# Outputs / checkpoints (keep directory markers)
+outputs/**
+!outputs/
+!outputs/.gitkeep
+!outputs/checkpoints/
+!outputs/checkpoints/.gitkeep
+!outputs/figures/
+!outputs/figures/.gitkeep
+!outputs/logs/
+!outputs/logs/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.hdf5
+
+# Hugging Face / torch caches (never commit)
+.cache/
+**/huggingface/
+**/transformers/
+**/torch/hub/
+
+# Jupyter
+.ipynb_checkpoints/

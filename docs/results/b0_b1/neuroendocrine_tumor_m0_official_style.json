@@ -1,0 +1,356 @@
+{
+ "setting": "0.25 um/px, radius 7.5 um = 30 px, grid 0.50..0.99, keep score > thr, evalutils score_detection",
+ "B0": {
+  "tp": 195,
+  "fp": 137,
+  "fn": 113,
+  "precision": 0.5873493958212368,
+  "recall": 0.6331168810613088,
+  "f1": 0.6093750006103515,
+  "threshold": 0.7300000000000002
+ },
+ "B1_per_K": {
+  "1": {
+   "precision": {
+    "mean": 0.7225154996808969,
+    "sd": 0.18789160250713208
+   },
+   "recall": {
+    "mean": 0.5584415566284365,
+    "sd": 0.09874614465176933
+   },
+   "f1": {
+    "mean": 0.6055552418654935,
+    "sd": 0.03352070762502978
+   },
+   "threshold": {
+    "mean": 0.8140000000000004,
+    "sd": 0.12856904759700147
+   },
+   "n_draws": 5,
+   "n_fallback_no_mitoses": 1
+  },
+  "2": {
+   "precision": {
+    "mean": 0.8110209104760981,
+    "sd": 0.1320488354632375
+   },
+   "recall": {
+    "mean": 0.5103896087325013,
+    "sd": 0.07800320426853634
+   },
+   "f1": {
+    "mean": 0.6141840652818678,
+    "sd": 0.01948276868964522
+   },
+   "threshold": {
+    "mean": 0.8740000000000002,
+    "sd": 0.08324662155306972
+   },
+   "n_draws": 5,
+   "n_fallback_no_mitoses": 1
+  },
+  "5": {
+   "precision": {
+    "mean": 0.7911834374684441,
+    "sd": 0.08530255434218165
+   },
+   "recall": {
+    "mean": 0.5279220762080452,
+    "sd": 0.0484082088290221
+   },
+   "f1": {
+    "mean": 0.628305267025107,
+    "sd": 0.00771575270970686
+   },
+   "threshold": {
+    "mean": 0.8680000000000003,
+    "sd": 0.055407580708780324
+   },
+   "n_draws": 5,
+   "n_fallback_no_mitoses": 0
+  },
+  "10": {
+   "precision": {
+    "mean": 0.7049725782484029,
+    "sd": 0.05752798674191271
+   },
+   "recall": {
+    "mean": 0.5740259721622533,
+    "sd": 0.02323187501547874
+   },
+   "f1": {
+    "mean": 0.6309935355614628,
+    "sd": 0.006084975124203387
+   },
+   "threshold": {
+    "mean": 0.8080000000000002,
+    "sd": 0.04024922359499625
+   },
+   "n_draws": 5,
+   "n_fallback_no_mitoses": 0
+  }
+ },
+ "B1_rows": [
+  {
+   "draw": 0,
+   "K": 1,
+   "labelled_mitoses": 4,
+   "threshold": 0.9300000000000004,
+   "fallback_no_mitoses": false,
+   "precision": 0.9072847622034121,
+   "recall": 0.4448051933610221,
+   "f1": 0.596949891945643,
+   "tp": 137,
+   "fp": 14,
+   "fn": 171
+  },
+  {
+   "draw": 0,
+   "K": 2,
+   "labelled_mitoses": 8,
+   "threshold": 0.9300000000000004,
+   "fallback_no_mitoses": false,
+   "precision": 0.9072847622034121,
+   "recall": 0.4448051933610221,
+   "f1": 0.596949891945643,
+   "tp": 137,
+   "fp": 14,
+   "fn": 171
+  },
+  {
+   "draw": 0,
+   "K": 5,
+   "labelled_mitoses": 18,
+   "threshold": 0.8800000000000003,
+   "fallback_no_mitoses": false,
+   "precision": 0.8078817694193017,
+   "recall": 0.5324675307387418,
+   "f1": 0.641878669976754,
+   "tp": 164,
+   "fp": 39,
+   "fn": 144
+  },
+  {
+   "draw": 0,
+   "K": 10,
+   "labelled_mitoses": 69,
+   "threshold": 0.8800000000000003,
+   "fallback_no_mitoses": false,
+   "precision": 0.8078817694193017,
+   "recall": 0.5324675307387418,
+   "f1": 0.641878669976754,
+   "tp": 164,
+   "fp": 39,
+   "fn": 144
+  },
+  {
+   "draw": 1,
+   "K": 1,
+   "labelled_mitoses": 5,
+   "threshold": 0.9000000000000004,
+   "fallback_no_mitoses": false,
+   "precision": 0.8453038627331279,
+   "recall": 0.4967532451404115,
+   "f1": 0.625766871930947,
+   "tp": 153,
+   "fp": 28,
+   "fn": 155
+  },
+  {
+   "draw": 1,
+   "K": 2,
+   "labelled_mitoses": 5,
+   "threshold": 0.9000000000000004,
+   "fallback_no_mitoses": false,
+   "precision": 0.8453038627331279,
+   "recall": 0.4967532451404115,
+   "f1": 0.625766871930947,
+   "tp": 153,
+   "fp": 28,
+   "fn": 155
+  },
+  {
+   "draw": 1,
+   "K": 5,
+   "labelled_mitoses": 27,
+   "threshold": 0.9000000000000004,
+   "fallback_no_mitoses": false,
+   "precision": 0.8453038627331279,
+   "recall": 0.4967532451404115,
+   "f1": 0.625766871930947,
+   "tp": 153,
+   "fp": 28,
+   "fn": 155
+  },
+  {
+   "draw": 1,
+   "K": 10,
+   "labelled_mitoses": 151,
+   "threshold": 0.7900000000000003,
+   "fallback_no_mitoses": false,
+   "precision": 0.6792452804556782,
+   "recall": 0.5844155825181312,
+   "f1": 0.62827225195764,
+   "tp": 180,
+   "fp": 85,
+   "fn": 128
+  },
+  {
+   "draw": 2,
+   "K": 1,
+   "labelled_mitoses": 1,
+   "threshold": 0.6300000000000001,
+   "fallback_no_mitoses": false,
+   "precision": 0.4647577082274059,
+   "recall": 0.6850649328406982,
+   "f1": 0.5538057748637719,
+   "tp": 211,
+   "fp": 243,
+   "fn": 97
+  },
+  {
+   "draw": 2,
+   "K": 2,
+   "labelled_mitoses": 5,
+   "threshold": 0.9300000000000004,
+   "fallback_no_mitoses": false,
+   "precision": 0.9072847622034121,
+   "recall": 0.4448051933610221,
+   "f1": 0.596949891945643,
+   "tp": 137,
+   "fp": 14,
+   "fn": 171
+  },
+  {
+   "draw": 2,
+   "K": 5,
+   "labelled_mitoses": 22,
+   "threshold": 0.9000000000000004,
+   "fallback_no_mitoses": false,
+   "precision": 0.8453038627331279,
+   "recall": 0.4967532451404115,
+   "f1": 0.625766871930947,
+   "tp": 153,
+   "fp": 28,
+   "fn": 155
+  },
+  {
+   "draw": 2,
+   "K": 10,
+   "labelled_mitoses": 54,
+   "threshold": 0.7900000000000003,
+   "fallback_no_mitoses": false,
+   "precision": 0.6792452804556782,
+   "recall": 0.5844155825181312,
+   "f1": 0.62827225195764,
+   "tp": 180,
+   "fp": 85,
+   "fn": 128
+  },
+  {
+   "draw": 3,
+   "K": 1,
+   "labelled_mitoses": 0,
+   "threshold": 0.7300000000000002,
+   "fallback_no_mitoses": true,
+   "precision": 0.5873493958212368,
+   "recall": 0.6331168810613088,
+   "f1": 0.6093750006103515,
+   "tp": 195,
+   "fp": 137,
+   "fn": 113
+  },
+  {
+   "draw": 3,
+   "K": 2,
+   "labelled_mitoses": 0,
+   "threshold": 0.7300000000000002,
+   "fallback_no_mitoses": true,
+   "precision": 0.5873493958212368,
+   "recall": 0.6331168810613088,
+   "f1": 0.6093750006103515,
+   "tp": 195,
+   "fp": 137,
+   "fn": 113
+  },
+  {
+   "draw": 3,
+   "K": 5,
+   "labelled_mitoses": 29,
+   "threshold": 0.7700000000000002,
+   "fallback_no_mitoses": false,
+   "precision": 0.6416382230660812,
+   "recall": 0.610389608407826,
+   "f1": 0.6256239606894776,
+   "tp": 188,
+   "fp": 105,
+   "fn": 120
+  },
+  {
+   "draw": 3,
+   "K": 10,
+   "labelled_mitoses": 207,
+   "threshold": 0.7900000000000003,
+   "fallback_no_mitoses": false,
+   "precision": 0.6792452804556782,
+   "recall": 0.5844155825181312,
+   "f1": 0.62827225195764,
+   "tp": 180,
+   "fp": 85,
+   "fn": 128
+  },
+  {
+   "draw": 4,
+   "K": 1,
+   "labelled_mitoses": 4,
+   "threshold": 0.8800000000000003,
+   "fallback_no_mitoses": false,
+   "precision": 0.8078817694193017,
+   "recall": 0.5324675307387418,
+   "f1": 0.641878669976754,
+   "tp": 164,
+   "fp": 39,
+   "fn": 144
+  },
+  {
+   "draw": 4,
+   "K": 2,
+   "labelled_mitoses": 19,
+   "threshold": 0.8800000000000003,
+   "fallback_no_mitoses": false,
+   "precision": 0.8078817694193017,
+   "recall": 0.5324675307387418,
+   "f1": 0.641878669976754,
+   "tp": 164,
+   "fp": 39,
+   "fn": 144
+  },
+  {
+   "draw": 4,
+   "K": 5,
+   "labelled_mitoses": 87,
+   "threshold": 0.8900000000000003,
+   "fallback_no_mitoses": false,
+   "precision": 0.8157894693905817,
+   "recall": 0.5032467516128353,
+   "f1": 0.6224899605974097,
+   "tp": 155,
+   "fp": 35,
+   "fn": 153
+  },
+  {
+   "draw": 4,
+   "K": 10,
+   "labelled_mitoses": 208,
+   "threshold": 0.7900000000000003,
+   "fallback_no_mitoses": false,
+   "precision": 0.6792452804556782,
+   "recall": 0.5844155825181312,
+   "f1": 0.62827225195764,
+   "tp": 180,
+   "fp": 85,
+   "fn": 128
+  }
+ ]
+}

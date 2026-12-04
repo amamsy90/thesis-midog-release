@@ -1,0 +1,69 @@
+{
+ "mode": "fair",
+ "K": 1,
+ "draw": 2,
+ "cases": [
+  "370.tiff"
+ ],
+ "labels": {
+  "370.tiff": {
+   "mitosis": [
+    [
+     459.0,
+     3515.0,
+     509.0,
+     3565.0
+    ]
+   ],
+   "imposter": [
+    [
+     2254.0,
+     1324.0,
+     2304.0,
+     1374.0
+    ],
+    [
+     4884.0,
+     1470.0,
+     4934.0,
+     1520.0
+    ],
+    [
+     731.0,
+     2526.0,
+     781.0,
+     2576.0
+    ],
+    [
+     2634.0,
+     2037.0,
+     2684.0,
+     2087.0
+    ],
+    [
+     6157.0,
+     4132.0,
+     6207.0,
+     4182.0
+    ],
+    [
+     589.0,
+     932.0,
+     639.0,
+     982.0
+    ]
+   ]
+  }
+ },
+ "skip_reason": "k1_threshold_only",
+ "n_mitosis": 1,
+ "n_imposter": 6,
+ "domain": "neuroendocrine_tumor",
+ "split_file": "data/splits/target_neuroendocrine_case_split.json",
+ "split_sha256": "1b587b7c8f60ed417bb1f8cdebe2a46d1e7c07be9f09036678afd5c233ea0c2b",
+ "source_threshold": 0.7352259755134583,
+ "radius_px": 30.0,
+ "git_commit": "78caaeea0a9cc231d6e965fd2788209d27f50de9",
+ "label_source": "MIDOG++ COCO category 1 (mitosis) and 2 (imposter / hard negative)",
+ "content_sha256": "15867cec8cf5dd5d5db6e93ec1bf570c6e30c0451dc26e94afbfdc5a9eed45cb"
+}
