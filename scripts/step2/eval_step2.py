@@ -28,6 +28,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import common as CM  # noqa: E402
 from common import BB, E, L  # noqa: E402
+from midog_thesis.paths import coco_json  # noqa: E402
 
 METHODS = ("B2", "B3", "M")
 
@@ -35,7 +36,7 @@ METHODS = ("B2", "B3", "M")
 def load_gts(root: Path):
     """Mitosis centres per case from the COCO file (category 1 only), as week10_rescore.py, without torch."""
     import pandas as pd
-    m = pd.read_csv(root / "data/manifest.csv"); data = json.load(open(root / "data/raw/annotations/MIDOG++.json"))
+    m = pd.read_csv(root / "data/manifest.csv"); data = json.load(open(coco_json()))  # annotation path from the project helper (root == CM.ROOT)
     by = defaultdict(list)
     for x in data["annotations"]:
         if x["category_id"] == 1:

@@ -18,6 +18,12 @@ from pathlib import Path
 import numpy as np
 
 REPO = Path(__file__).resolve().parents[2]
+# The annotation file name comes from the project helper. paths.py is loaded by file location so that the real
+# midog_thesis package is not imported here (the smoke run imports the copy in its temporary repository).
+import importlib.util as _ilu  # noqa: E402
+_spec = _ilu.spec_from_file_location("_thesis_paths", REPO / "src" / "midog_thesis" / "paths.py")
+_paths = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_paths)
+COCO_JSON_NAME = _paths.COCO_JSON_NAME
 DOMAIN = "neuroendocrine_tumor"
 PATCH = """
 import sys, runpy, torch
@@ -50,7 +56,7 @@ def make_repo(tmp: Path, device: str):
         np.save(tmp / f"data/processed/rois/{c.split('.')[0]}_mask.npy", np.ones((40, 40), np.float32))
         rows.append(f"{c},{i},{dom},x,640,640,{nm},{nh}")
     (tmp / "data/manifest.csv").write_text("file_name,image_id,domain,tumor_type,width,height,n_mitotic,n_hard_negative\n" + "\n".join(rows) + "\n")
-    json.dump({"annotations": anns, "images": [], "categories": []}, open(tmp / "data/raw/annotations/MIDOG++.json", "w"))
+    json.dump({"annotations": anns, "images": [], "categories": []}, open(tmp / "data" / "raw" / "annotations" / COCO_JSON_NAME, "w"))  # synthetic copy, same layout as paths.coco_json()
     split = {"target_domain": DOMAIN, "seed": 42, "test": test, "pool": pool, "ks": [1, 2, 3], "totals": {}, "min_mitoses_first": 0,
              "cases": {c: {"bin": "x"} for c in target},
              "draw_subsets": [{"draw": 0, "budgets": {"1": pool[:1], "2": pool[:2], "3": pool}},
