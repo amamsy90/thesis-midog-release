@@ -8,7 +8,7 @@ It replaces the older `CHECKPOINTS.md` of the submission zip, which lists the ea
 
 ## Files in the release
 
-Download all four zip parts plus `SHA256SUMS.txt`. Every part is under 1.9 GB.
+Download all five zip parts plus `SHA256SUMS.txt`. Every part is under 1.9 GB.
 
 | Asset | Size (bytes) | Files | SHA-256 |
 |---|---:|---:|---|
@@ -16,8 +16,9 @@ Download all four zip parts plus `SHA256SUMS.txt`. Every part is under 1.9 GB.
 | `b3_part1.zip` | 1,616,418,004 | 50 | `17bb4597c086f272f9f796537502e3da8f2d0bd886a454bf150d32f3273da6a1` |
 | `b3_part2.zip` | 1,616,645,961 | 50 | `a7d900c4a1ce6cbd655fea48d8f0f7a471c972ac59f6773ea387040f5ab14977` |
 | `b3_part3.zip` | 1,293,259,728 | 40 | `b1e6b63172f5d5e33713fe704de8cab8ddbc99106c1933a1d0216a6b41701395` |
+| `m0_candidates_eval.zip` | 7,885,442 | 4 | `e2b9cd5c6b8d2e294927cf97a92d2a4b115968c45c6793747c484d07479b651f` |
 
-Total: 4,705,952,223 bytes (about 4.38 GiB) in 604 files; 5,056,495,246 bytes (about 4.71 GiB) uncompressed.
+Total: 4,713,837,665 bytes (about 4.39 GiB) in 608 files; 5,088,524,548 bytes (about 4.74 GiB) uncompressed.
 `SHA256SUMS.txt` and this file are attached to the release as well.
 
 ## Contents of each part
@@ -42,6 +43,11 @@ All paths are relative to the repository root.
 
 `train_state.pt` (optimizer state, 346,535,201 bytes) and `run.log` of the M0 folder are not included.
 The files in `manifests/` are byte-identical to the originals.
+
+### `m0_candidates_eval.zip` (added 6 Dec 2026, after the first release upload)
+
+M0 candidate cache read by `scripts/step2/eval_step2.py` to score the M runs: `outputs/correction/neuroendocrine_tumor/m0_candidates_seed0/` with `target.pkl` (20,766,396 bytes, 55 images), `source_val.pkl` (11,262,122 bytes, 45 images), `run_manifest.json` and `check_vs_saved_m0.json`. Candidate positions, scores and 1024-d box features only. Made on 30 Oct 2026 with the same M0 `model.pt`. `source_train.pkl` (94,841,692 bytes, needed only to train M) is not included.
+Without this part the evaluation stops with a `TypeError` at the first M row.
 
 ### `b3_part1.zip`, `b3_part2.zip`, `b3_part3.zip`
 
@@ -77,10 +83,10 @@ None of them contains image pixels. Load them only from this release or your own
 ```bash
 cd <repo>                      # your clone of thesis-midog-release
 sha256sum -c SHA256SUMS.txt    # run in the folder with the downloaded zips
-for z in m0_and_small.zip b3_part1.zip b3_part2.zip b3_part3.zip; do unzip -o /path/to/$z -d .; done
+for z in m0_and_small.zip b3_part1.zip b3_part2.zip b3_part3.zip m0_candidates_eval.zip; do unzip -o /path/to/$z -d .; done
 ```
 
-This creates `outputs/m0/neuroendocrine_tumor/` and `results_step2/` under the repository root. `outputs/` and `results_step2/` are gitignored, so nothing needs to be committed.
+This creates `outputs/m0/neuroendocrine_tumor/`, `outputs/correction/neuroendocrine_tumor/m0_candidates_seed0/` and `results_step2/` under the repository root. They are gitignored, so nothing needs to be committed. The full evaluation command is in the README, section "Run from the release".
 
 Check the start model: `sha256sum outputs/m0/neuroendocrine_tumor/model.pt` must print `60a65f8c...e25e01e1` (see above).
 

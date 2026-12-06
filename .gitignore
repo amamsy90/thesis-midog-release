@@ -78,3 +78,5 @@ outputs/**
 
 # Jupyter
 .ipynb_checkpoints/
+# Step 2 run outputs restored from the release (large)
+results_step2/
